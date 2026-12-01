@@ -1,0 +1,2209 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1b1e24" id="themeColorMeta" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>珊瑚模型 (Sango) 雅虎日拍竞标作战看板 · 12/02–12/06</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #efeae0;
+      --text: #1c1e22;
+      --text-muted: #5f6570;
+      --border: #dfd8ca;
+      --brass: #9e6d1a;
+      --brass-soft: #fbf4e4;
+      --brass-border: #e3c888;
+      --crimson: #be2e23;
+      --crimson-soft: #fdf0ee;
+      --crimson-border: #efb9b4;
+      --emerald: #0d6e63;
+      --emerald-soft: #eaf7f5;
+      --emerald-border: #a6ddd5;
+      --navy: #1f3b63;
+      --navy-soft: #edf3fb;
+      --copper: #7c3f1d;
+      --copper-soft: #faefe8;
+      --amber: #b45309;
+      --amber-soft: #fef6e6;
+      --shadow: 0 2px 10px rgba(24, 27, 32, 0.05);
+      --radius: 12px;
+      --mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121418;
+      --bg-elevated: #1b1f26;
+      --bg-subtle: #242933;
+      --text: #eceef2;
+      --text-muted: #9aa2b1;
+      --border: #2e3542;
+      --brass: #e0ae4f;
+      --brass-soft: rgba(224, 174, 79, 0.13);
+      --brass-border: rgba(224, 174, 79, 0.38);
+      --crimson: #f26d63;
+      --crimson-soft: rgba(242, 109, 99, 0.13);
+      --crimson-border: rgba(242, 109, 99, 0.36);
+      --emerald: #3ecfb9;
+      --emerald-soft: rgba(62, 207, 185, 0.12);
+      --emerald-border: rgba(62, 207, 185, 0.35);
+      --navy: #84b2f6;
+      --navy-soft: rgba(132, 178, 246, 0.13);
+      --copper: #eba075;
+      --copper-soft: rgba(235, 160, 117, 0.13);
+      --amber: #f5b349;
+      --amber-soft: rgba(245, 179, 73, 0.13);
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.32);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: calc(68px + env(safe-area-inset-bottom));
+      transition: background 0.2s ease, color 0.2s ease;
+      overflow-x: clip;
+    }
+
+    button, a, select, input, label {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    .container {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding-left: max(20px, env(safe-area-inset-left));
+      padding-right: max(20px, env(safe-area-inset-right));
+    }
+
+    /* Top Header */
+    .hero {
+      background: linear-gradient(135deg, #1b1e24 0%, #27231d 100%);
+      color: #f7f4ec;
+      border-bottom: 3px solid #c9963b;
+      padding: calc(24px + env(safe-area-inset-top)) 0 22px;
+    }
+
+    .hero-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hero-title-group {
+      min-width: 0;
+    }
+
+    .brand-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #e6be70;
+      background: rgba(230, 190, 112, 0.14);
+      border: 1px solid rgba(230, 190, 112, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      font-weight: 600;
+      max-width: 100%;
+    }
+
+    .hero h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .hero-sub {
+      font-size: 13.5px;
+      color: #b9bec9;
+      margin-top: 4px;
+    }
+
+    .clock-panel {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .clock-box {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 8px 14px;
+      text-align: right;
+    }
+
+    .clock-label {
+      font-size: 11px;
+      color: #b8bfcc;
+    }
+
+    .clock-time {
+      font-family: var(--mono);
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffd98e;
+      letter-spacing: 0.01em;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .clock-sep {
+      opacity: 0.45;
+      font-weight: 400;
+    }
+
+    .action-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--brass);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-hero {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8f6f0;
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-hero:hover {
+      background: rgba(230, 190, 112, 0.22);
+      border-color: #e6be70;
+    }
+
+    .btn-brass {
+      background: var(--brass-soft);
+      color: var(--brass);
+      border-color: var(--brass-border);
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .kpi-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 17px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+
+    .kpi-card.highlight {
+      border-color: var(--brass-border);
+      background: linear-gradient(180deg, var(--brass-soft) 0%, var(--bg-elevated) 70%);
+    }
+
+    .kpi-title {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kpi-val {
+      font-family: var(--mono);
+      font-size: 20px;
+      font-weight: 700;
+      margin-top: 6px;
+      color: var(--text);
+      line-height: 1.25;
+      word-break: break-word;
+    }
+
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      line-height: 1.45;
+    }
+
+    .rate-input {
+      width: 60px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      padding: 2px 5px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      text-align: center;
+    }
+
+    /* Redline Checklist */
+    .redline-panel {
+      margin-top: 18px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--crimson);
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .redline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .redline-header-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .redline-header h2 {
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .redline-progress {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid var(--crimson-border);
+      white-space: nowrap;
+    }
+
+    .redline-progress.all-done {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border-color: var(--emerald-border);
+    }
+
+    .redline-toggle-btn {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 4px 10px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .redline-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .redline-panel.collapsed .redline-grid {
+      display: none;
+    }
+
+    .redline-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      cursor: pointer;
+      line-height: 1.5;
+    }
+
+    .redline-item code {
+      font-family: var(--mono);
+      font-size: 12px;
+      background: var(--bg-subtle);
+      padding: 1px 5px;
+      border-radius: 4px;
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .redline-item input[type="checkbox"] {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--brass);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .redline-item.checked span {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    /* Controls Bar */
+    .toolbar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .pill {
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill:hover {
+      color: var(--text);
+      border-color: var(--brass);
+    }
+
+    .pill.active {
+      background: var(--brass);
+      color: #ffffff;
+      border-color: var(--brass);
+    }
+
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      font-family: var(--sans);
+      font-size: 13px;
+      padding: 7px 30px 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      min-width: 210px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--brass);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 7px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 15px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .view-btn {
+      font-family: var(--sans);
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border: none;
+      background: var(--bg);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .view-btn.active {
+      background: var(--text);
+      color: var(--bg-elevated);
+    }
+
+    /* Quick Day Jump Bar */
+    .day-jump-bar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 12px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+
+    .day-jump-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .day-jump-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .day-jump-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .day-jump-chip:hover {
+      border-color: var(--brass);
+      background: var(--brass-soft);
+      color: var(--brass);
+    }
+
+    .day-jump-chip.flagship-day {
+      border-color: var(--brass-border);
+      background: var(--brass-soft);
+      color: var(--brass);
+    }
+
+    /* Day Sections (Timeline View) */
+    .day-section {
+      margin-top: 22px;
+      scroll-margin-top: 14px;
+    }
+
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 8px 4px 10px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 12px;
+      gap: 8px;
+    }
+
+    .day-title {
+      font-size: 17px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .day-theme {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .lot-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .lot-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 158px 1fr 270px;
+      gap: 18px;
+      align-items: start;
+      transition: border-color 0.15s ease, opacity 0.2s ease;
+    }
+
+    .lot-card.tier-flagship {
+      border: 2px solid var(--brass);
+      background: linear-gradient(90deg, var(--brass-soft) 0%, var(--bg-elevated) 36%);
+    }
+
+    .lot-card.tier-must {
+      border-left: 4px solid var(--crimson);
+    }
+
+    .lot-card.tier-new {
+      border-left: 4px solid var(--emerald);
+    }
+
+    .lot-card.status-skip {
+      opacity: 0.56;
+    }
+
+    .lot-card.status-won {
+      border-color: var(--emerald);
+    }
+
+    /* Time Column */
+    .time-col {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .time-main {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .cst-time {
+      font-family: var(--mono);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .jst-time {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .countdown-pill {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      width: fit-content;
+      margin-top: 2px;
+    }
+
+    .countdown-pill.soon {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .countdown-pill.urgent {
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      animation: pulse 1.4s infinite;
+    }
+
+    .countdown-pill.ended {
+      opacity: 0.65;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.62; }
+    }
+
+    /* Content Column */
+    .content-col {
+      min-width: 0;
+    }
+
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 7px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 6px;
+    }
+
+    .badge-flagship {
+      background: var(--brass);
+      color: #fff;
+    }
+
+    .badge-must {
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid var(--crimson-border);
+    }
+
+    .badge-new {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid var(--emerald-border);
+    }
+
+    .badge-optional {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge-gauge-16 {
+      background: var(--navy-soft);
+      color: var(--navy);
+      font-family: var(--mono);
+    }
+
+    .badge-gauge-12 {
+      background: var(--copper-soft);
+      color: var(--copper);
+      font-family: var(--mono);
+    }
+
+    .lot-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+      line-height: 1.4;
+      word-break: break-word;
+    }
+
+    .link-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .yahoo-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--brass);
+      background: var(--brass-soft);
+      border: 1px solid var(--brass-border);
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .yahoo-link:hover {
+      filter: brightness(0.96);
+      text-decoration: underline;
+    }
+
+    .copy-id-btn {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .copy-id-btn:hover {
+      color: var(--text);
+      border-color: var(--brass);
+    }
+
+    .role-text {
+      font-size: 13.5px;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .alert-box {
+      margin-top: 6px;
+      padding: 7px 11px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .alert-danger {
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid var(--crimson-border);
+    }
+
+    .alert-warn {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid var(--brass-border);
+    }
+
+    .alert-info {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    /* Price & Tracker Column */
+    .price-col {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .price-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+
+    .price-label {
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .price-current {
+      font-family: var(--mono);
+      font-weight: 600;
+      color: var(--text);
+      text-align: right;
+    }
+
+    .price-cap {
+      font-family: var(--mono);
+      font-weight: 700;
+      color: var(--crimson);
+      text-align: right;
+    }
+
+    .tracker-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 2px 0;
+    }
+
+    .tracker-controls {
+      display: grid;
+      grid-template-columns: 1fr 112px;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .status-select, .bid-input {
+      font-family: var(--sans);
+      font-size: 12.5px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-weight: 600;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .bid-input {
+      font-family: var(--mono);
+      text-align: right;
+    }
+
+    .cny-hint {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: right;
+      font-family: var(--mono);
+    }
+
+    /* Table View */
+    .table-mobile-hint {
+      display: none;
+      margin-top: 14px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--brass-soft);
+      border: 1px solid var(--brass-border);
+      color: var(--brass);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .table-wrap {
+      margin-top: 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 980px;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--text);
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 13px;
+      border-bottom: 2px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 11px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover td {
+      background: rgba(158, 109, 26, 0.04);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      right: 24px;
+      background: #1c1e22;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: all 0.2s ease;
+      z-index: 999;
+      max-width: calc(100vw - 32px);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Floating Back to Top */
+    .back-top-btn {
+      position: fixed;
+      right: max(16px, env(safe-area-inset-right));
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--brass-border);
+      background: var(--bg-elevated);
+      color: var(--brass);
+      font-size: 18px;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 900;
+    }
+
+    .back-top-btn.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 980px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .lot-card {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .lot-card.tier-flagship {
+        background: linear-gradient(180deg, var(--brass-soft) 0%, var(--bg-elevated) 28%);
+      }
+      .time-col {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        padding-bottom: 10px;
+        border-bottom: 1px dashed var(--border);
+      }
+      .countdown-pill {
+        margin-top: 0;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .redline-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .table-mobile-hint {
+        display: block;
+      }
+      .table-wrap {
+        margin-top: 10px;
+      }
+      /* Prevent iOS Safari automatic zoom on input/select focus */
+      .search-input,
+      .rate-input,
+      .status-select,
+      .bid-input {
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding-left: max(12px, env(safe-area-inset-left));
+        padding-right: max(12px, env(safe-area-inset-right));
+      }
+
+      .hero {
+        padding: calc(16px + env(safe-area-inset-top)) 0 16px;
+      }
+
+      .hero-inner {
+        gap: 12px;
+      }
+
+      .brand-tag {
+        font-size: 11px;
+        padding: 3px 9px;
+        margin-bottom: 6px;
+        letter-spacing: 0.04em;
+      }
+
+      .hero h1 {
+        font-size: 19px;
+      }
+
+      .hero-sub {
+        font-size: 12.5px;
+        line-height: 1.45;
+        margin-top: 5px;
+      }
+
+      .clock-panel {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 9px;
+      }
+
+      .clock-box {
+        width: 100%;
+        text-align: left;
+        padding: 9px 12px;
+      }
+
+      .clock-label {
+        font-size: 11px;
+        margin-bottom: 2px;
+      }
+
+      .clock-time {
+        font-size: clamp(13px, 3.6vw, 15.5px);
+        justify-content: space-between;
+        gap: 6px;
+      }
+
+      .clock-sep {
+        display: none;
+      }
+
+      .action-btns {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 0.9fr;
+        gap: 7px;
+        width: 100%;
+      }
+
+      .btn-hero {
+        min-height: 40px;
+        padding: 8px 6px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+
+      /* Smart 2-column mobile KPI layout */
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .kpi-card {
+        padding: 12px 13px;
+      }
+
+      .kpi-next {
+        order: 1;
+        grid-column: 1 / -1;
+        border-color: var(--brass-border);
+      }
+
+      .kpi-budget {
+        order: 2;
+        grid-column: 1 / -1;
+      }
+
+      .kpi-core {
+        order: 3;
+      }
+
+      .kpi-won {
+        order: 4;
+      }
+
+      .kpi-title {
+        font-size: 11.5px;
+        flex-wrap: wrap;
+        gap: 3px;
+      }
+
+      .kpi-val {
+        font-size: 18px;
+        margin-top: 4px;
+      }
+
+      .kpi-core .kpi-val,
+      .kpi-won .kpi-val {
+        font-size: clamp(13px, 3.7vw, 16.5px);
+        letter-spacing: -0.03em;
+      }
+
+      .kpi-sub {
+        font-size: 11.5px;
+        margin-top: 4px;
+      }
+
+      .rate-input {
+        width: 68px;
+        min-height: 34px;
+        padding: 3px 6px;
+      }
+
+      /* Redline checklist mobile */
+      .redline-panel {
+        margin-top: 14px;
+        padding: 12px 13px;
+      }
+
+      .redline-header h2 {
+        font-size: 14px;
+      }
+
+      .redline-item {
+        padding: 10px;
+        font-size: 12.5px;
+      }
+
+      .redline-item input[type="checkbox"] {
+        width: 19px;
+        height: 19px;
+        margin-top: 2px;
+      }
+
+      /* Toolbar mobile: horizontal scroll filter chips + full width search & segmented switch */
+      .toolbar {
+        margin-top: 14px;
+        padding: 11px 12px;
+        gap: 10px;
+      }
+
+      .filter-pills {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+
+      .filter-pills::-webkit-scrollbar {
+        display: none;
+      }
+
+      .pill {
+        flex-shrink: 0;
+        white-space: nowrap;
+        min-height: 36px;
+        padding: 6px 12px;
+        font-size: 12.5px;
+      }
+
+      .toolbar-right {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+
+      .search-wrap {
+        width: 100%;
+      }
+
+      .search-input {
+        width: 100%;
+        min-width: 0;
+        min-height: 42px;
+        padding: 8px 34px 8px 12px;
+      }
+
+      .view-switch {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .view-btn {
+        min-height: 40px;
+        font-size: 13px;
+      }
+
+      /* Day section & cards mobile */
+      .day-section {
+        margin-top: 18px;
+      }
+
+      .day-header {
+        padding: 6px 2px 8px;
+        margin-bottom: 10px;
+        gap: 4px;
+      }
+
+      .day-title {
+        font-size: 15.5px;
+      }
+
+      .day-theme {
+        font-size: 12px;
+        line-height: 1.4;
+      }
+
+      .lot-card {
+        padding: 13px;
+        gap: 11px;
+      }
+
+      .cst-time {
+        font-size: 19px;
+        line-height: 1.15;
+      }
+
+      .jst-time {
+        font-size: 11.5px;
+      }
+
+      .countdown-pill {
+        font-size: 12px;
+        padding: 4px 9px;
+      }
+
+      .lot-title {
+        font-size: 15.5px;
+        margin-bottom: 8px;
+      }
+
+      .link-row {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 8px;
+        margin-bottom: 9px;
+      }
+
+      .yahoo-link {
+        flex: 1;
+        justify-content: center;
+        min-height: 42px;
+        padding: 8px 10px;
+        font-size: 13px;
+        border-radius: 8px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .copy-id-btn {
+        min-height: 42px;
+        padding: 8px 12px;
+        font-size: 12.5px;
+        border-radius: 8px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .role-text {
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      .alert-box {
+        font-size: 12px;
+        padding: 7px 10px;
+      }
+
+      .price-col {
+        padding: 11px 12px;
+      }
+
+      .tracker-controls {
+        grid-template-columns: 1fr 122px;
+        gap: 8px;
+      }
+
+      .status-select, .bid-input {
+        min-height: 42px;
+        padding: 7px 9px;
+        border-radius: 8px;
+      }
+
+      .cny-hint {
+        font-size: 12px;
+      }
+
+      .toast {
+        left: 14px;
+        right: 14px;
+        bottom: calc(20px + env(safe-area-inset-bottom));
+        text-align: center;
+        max-width: none;
+      }
+    }
+
+    .label-short {
+      display: none;
+    }
+
+    @media (max-width: 440px) {
+      .label-full {
+        display: none;
+      }
+      .label-short {
+        display: inline;
+      }
+      .tracker-controls {
+        grid-template-columns: 1fr 112px;
+      }
+    }
+
+    @media print {
+      .action-btns, .toolbar, .day-jump-bar, .toast, .back-top-btn, .redline-toggle-btn, .table-mobile-hint {
+        display: none !important;
+      }
+      .redline-panel.collapsed .redline-grid {
+        display: grid !important;
+      }
+      body {
+        background: #fff;
+      }
+      .lot-card {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-title-group">
+        <div class="brand-tag">🚂 SANGO MODEL · 珊瑚模型 雅虎日拍作战室</div>
+        <h1>12月2日—12月6日 竞拍截标日程与预算看板</h1>
+        <p class="hero-sub">涵盖 16番 (16.5mm) 与 12mm (HO1067 / HOn3½) 共 10 标拍品 · 支持雅虎直达、实时倒计时与参拍状态追踪</p>
+      </div>
+      <div class="clock-panel">
+        <div class="clock-box">
+          <div class="clock-label">北京时间 (CST) / 日本时间 (JST)</div>
+          <div class="clock-time" id="liveClock"><span>--:--:-- CST</span><span class="clock-sep">/</span><span>--:--:-- JST</span></div>
+        </div>
+        <div class="action-btns">
+          <button class="btn btn-hero" id="copyMdBtn" title="复制整理好的 Markdown 文档到剪贴板">📋 <span class="label-full">复制 Markdown 版</span><span class="label-short">复制MD</span></button>
+          <button class="btn btn-hero" id="themeBtn" title="切换深浅色主题">🌓 <span class="label-full">夜间/日间</span><span class="label-short">深浅色</span></button>
+          <button class="btn btn-hero" id="resetBtn" title="恢复默认参拍状态与预算">↺ <span class="label-full">重置状态</span><span class="label-short">重置</span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Summary -->
+    <section class="kpi-grid">
+      <div class="kpi-card kpi-core">
+        <div class="kpi-title">
+          <span>🔥 主力必争盘 (7标)</span>
+          <span>当前 141,749円</span>
+        </div>
+        <div class="kpi-val">190,100～208,000円</div>
+        <div class="kpi-sub" id="coreCnySub">折合人民币约 ¥9,220 ～ ¥10,088</div>
+      </div>
+
+      <div class="kpi-card highlight kpi-budget">
+        <div class="kpi-title">
+          <span>🎯 我的实时参拍预算 (<span id="activeCount">7</span>标)</span>
+          <span>动态汇总</span>
+        </div>
+        <div class="kpi-val" id="plannedYenVal">200,000円</div>
+        <div class="kpi-sub">
+          <span id="plannedCnyVal">≈ ¥9,700</span>
+          <span>｜汇率 100円=</span>
+          <input type="number" inputmode="decimal" step="0.05" min="1" max="15" value="4.85" id="rateInput" class="rate-input" aria-label="每100日元兑换人民币汇率" />
+          <span>元</span>
+        </div>
+      </div>
+
+      <div class="kpi-card kpi-won">
+        <div class="kpi-title">
+          <span>🏆 已中标战果</span>
+          <span id="wonGaugeNote">本地保存</span>
+        </div>
+        <div class="kpi-val" id="wonYenVal">0円 (0标)</div>
+        <div class="kpi-sub" id="wonCnyVal">中标后改状态即可统计</div>
+      </div>
+
+      <div class="kpi-card kpi-next">
+        <div class="kpi-title">
+          <span>⏳ 距离最近一场截标</span>
+          <span id="nextLotId" style="font-family: var(--mono);">--</span>
+        </div>
+        <div class="kpi-val" id="nextCountdown">--:--:--</div>
+        <div class="kpi-sub" id="nextLotTitle">正在计算截标队列...</div>
+      </div>
+    </section>
+
+    <!-- Critical Operational Checklist -->
+    <section class="redline-panel" id="redlinePanel">
+      <div class="redline-header" id="redlineHeader" role="button" tabindex="0" aria-expanded="true" aria-controls="redlineList">
+        <div class="redline-header-left">
+          <h2>⚠️ 关键操作红线与避坑核对表</h2>
+          <span class="redline-progress" id="redlineProgress">0 / 4</span>
+        </div>
+        <button type="button" class="redline-toggle-btn" id="redlineToggleBtn">收起 ▲</button>
+      </div>
+      <div class="redline-grid" id="redlineList">
+        <label class="redline-item">
+          <input type="checkbox" data-check="chk1" />
+          <span><strong>【周三 12/02 合并运费】</strong> <code>d1253925096</code> (19:17) 与 <code>f1253936928</code> (19:29) 为同卖家，若同中记得申请合并运费。</span>
+        </label>
+        <label class="redline-item">
+          <input type="checkbox" data-check="chk2" />
+          <span><strong>【周四 12/03 严苛付款时效】</strong> <code>f1254232919</code> ホキ4200 中标后必须在 <strong>50h内确认 / 60h内付款</strong>！</span>
+        </label>
+        <label class="redline-item">
+          <input type="checkbox" data-check="chk3" />
+          <span><strong>【周六 12/05 决战旗舰联系】</strong> <code>m1245442960</code> 新キューロク 79618 中标后 <strong>24h内必须发首次联系</strong>；拿下则周日跳过 <code>w1254223939</code>。</span>
+        </label>
+        <label class="redline-item">
+          <input type="checkbox" data-check="chk4" />
+          <span><strong>【周日 12/06 挂价+防撞车+换硬箱】</strong> <code>p1254336063</code> 须在 <strong>20:00前提前挂价</strong>（与 <code>f1254223777</code> 截标仅差17秒），到转运仓<strong>必换硬纸箱</strong>！</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Toolbar -->
+    <section class="toolbar">
+      <div class="filter-pills" id="filterPills">
+        <button class="pill active" data-filter="all">全部拍品 (10标)</button>
+        <button class="pill" data-filter="core">🌟🔥✨ 核心主力 (7标)</button>
+        <button class="pill" data-filter="optional">⚪ 可选/替补 (3标)</button>
+        <button class="pill" data-filter="16.5mm">16番 16.5mm (8标)</button>
+        <button class="pill" data-filter="12mm">12mm HO1067/HOn3½ (2标)</button>
+      </div>
+      <div class="toolbar-right">
+        <div class="search-wrap">
+          <input type="text" id="searchInput" class="search-input" placeholder="搜索编号/车型，如 79618、スハニ..." />
+          <button type="button" id="searchClearBtn" class="search-clear" aria-label="清空搜索">×</button>
+        </div>
+        <div class="view-switch">
+          <button class="view-btn active" data-view="cards">📅 按日卡片</button>
+          <button class="view-btn" data-view="table">📊 全景总表</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Day Jump Bar (Cards View) -->
+    <nav class="day-jump-bar" id="dayJumpBar" aria-label="按日期快速跳转"></nav>
+
+    <!-- Cards Container -->
+    <div id="cardsContainer"></div>
+
+    <!-- Table Container -->
+    <div id="tableHint" class="table-mobile-hint hidden">👈 左右滑动查看完整表格，手机端推荐切换「📅 按日卡片」</div>
+    <div id="tableContainer" class="table-wrap hidden">
+      <table>
+        <thead>
+          <tr>
+            <th>日期 / 北京时间截标</th>
+            <th>倒计时</th>
+            <th>优先级</th>
+            <th>拍品名称与雅虎直达</th>
+            <th>轨距规格</th>
+            <th>当前价</th>
+            <th>建议出价上限</th>
+            <th>核心定位与特殊提示</th>
+            <th>状态与我的出价</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <button type="button" class="back-top-btn" id="backTopBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+
+  <script>
+    const ITEMS = [{"seq": 1, "date": "2026-12-02", "dayShort": "12/02 周三", "dayTitle": "12月2日（周三・明晚）", "dayTheme": "第一夜 · 16番客列主力编组 & 同卖家合并运费机会", "cstTime": "19:17:18", "jstTime": "20:17 JST", "isoDeadline": "2026-12-02T19:17:18+08:00", "priority": "⚪ 可选", "priorityTier": "optional", "auctionId": "d1253925096", "url": "https://auctions.yahoo.co.jp/jp/auction/d1253925096", "title": "创立15周年 8620 成品 (误标9800/双煤水车)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 12000, "currentText": "12,000円", "minCapYen": 22000, "maxCapYen": 22000, "capText": "22,000円", "defaultBidYen": 22000, "defaultStatus": "watch", "role": "与下方客车同卖家可合并运费；练脱漆重喷", "alerts": [{"type": "info", "text": "📦 同卖家提示：与 19:29:52 截标的 f1253936928 双层顶客车同卖家，若同中可合并运费"}]}, {"seq": 2, "date": "2026-12-02", "dayShort": "12/02 周三", "dayTitle": "12月2日（周三・明晚）", "dayTheme": "第一夜 · 16番客列主力编组 & 同卖家合并运费机会", "cstTime": "19:29:52", "jstTime": "20:29 JST", "isoDeadline": "2026-12-02T19:29:52+08:00", "priority": "🔥 必拍", "priorityTier": "must", "auctionId": "f1253936928", "url": "https://auctions.yahoo.co.jp/jp/auction/f1253936928", "title": "双层顶客车 3辆涂装成品 (スハニ31+スハ32×2)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 17289, "currentText": "17,289円", "minCapYen": 27000, "maxCapYen": 30000, "capText": "27,000～30,000円", "defaultBidYen": 30000, "defaultStatus": "plan", "role": "给 16番 C59 / D50 配齐主力客列编组", "alerts": [{"type": "info", "text": "📦 与上方 d1253925096 同卖家（截标相隔 12分34秒）"}]}, {"seq": 3, "date": "2026-12-03", "dayShort": "12/03 周四", "dayTitle": "12月3日（周四）", "dayTheme": "第二夜 · 12mm 首焊练手货车（注意严苛交易时效）", "cstTime": "20:50:45", "jstTime": "21:50 JST", "isoDeadline": "2026-12-03T20:50:45+08:00", "priority": "🔥 必拍", "priorityTier": "must", "auctionId": "f1254232919", "url": "https://auctions.yahoo.co.jp/jp/auction/f1254232919", "title": "ホキ4200 漏斗货车套件 (含台车轮对)", "gaugeCode": "HO1067", "gaugeMm": "12mm", "gaugeGroup": "12mm", "currentYen": 510, "currentText": "510円", "minCapYen": 6000, "maxCapYen": 8000, "capText": "6,000～8,000円", "defaultBidYen": 8000, "defaultStatus": "plan", "role": "12mm首焊练手 + 给 12mm 79618 挂货车", "alerts": [{"type": "danger", "text": "⏰ 严苛时效红线：中标后须 50h 内确认交易 / 60h 内完成付款！"}]}, {"seq": 4, "date": "2026-12-04", "dayShort": "12/04 周五", "dayTitle": "12月4日（周五）", "dayTheme": "第三夜 · 12mm 原厂涂装成品低价埋伏", "cstTime": "20:50:00", "jstTime": "21:50 JST", "isoDeadline": "2026-12-04T20:50:00+08:00", "priority": "⚪ 可选捡漏", "priorityTier": "optional", "auctionId": "g1254220048", "url": "https://auctions.yahoo.co.jp/jp/auction/g1254220048", "title": "9600形 原厂级涂装成品 (零海绵伤)", "gaugeCode": "HOn3 1/2", "gaugeMm": "12mm", "gaugeGroup": "12mm", "currentYen": 11100, "currentText": "11,100円", "minCapYen": 38000, "maxCapYen": 42000, "capText": "38,000～42,000円", "defaultBidYen": 40000, "defaultStatus": "watch", "role": "低价埋伏，作 12mm 跑车及 79618 装配参照", "alerts": []}, {"seq": 5, "date": "2026-12-05", "dayShort": "12/05 周六🌟", "dayTitle": "12月5日（周六・决战）", "dayTheme": "第四夜 · 决战之夜！珊瑚最高工艺绝唱 2016版 79618", "cstTime": "20:25:33", "jstTime": "21:25 JST", "isoDeadline": "2026-12-05T20:25:33+08:00", "priority": "🌟 核心旗舰", "priorityTier": "flagship", "auctionId": "m1245442960", "url": "https://auctions.yahoo.co.jp/jp/auction/m1245442960", "title": "2016版 新キューロク 79618 全套套件", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 95000, "currentText": "95,000円 (0出价)", "minCapYen": 95000, "maxCapYen": 100000, "capText": "95,000円起拍卡点 (极限 100,000円)", "defaultBidYen": 95000, "defaultStatus": "plan", "role": "珊瑚最高工艺绝唱（做裸铜 生地仕上げ）", "alerts": [{"type": "danger", "text": "🚨 决战时效红线：中标后 24h 内必须发出首次联系！"}, {"type": "warn", "text": "🎯 卡点策略：当前 0 出价，95,000円 起拍卡点（死守极限上限 100,000円）"}]}, {"seq": 6, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "19:57:58", "jstTime": "20:57 JST", "isoDeadline": "2026-12-06T19:57:58+08:00", "priority": "⚪ 替补备胎", "priorityTier": "backup", "auctionId": "w1254223939", "url": "https://auctions.yahoo.co.jp/jp/auction/w1254223939", "title": "老金盒 9600 后期套件 (赠5包补品/免邮)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 8750, "currentText": "8,750円", "minCapYen": 0, "maxCapYen": 25000, "capText": "仅周六未中标时拍 (或 ≤25,000円捡漏)", "defaultBidYen": 25000, "defaultStatus": "watch", "role": "周六已拿下 m1245442960 则直接跳过", "alerts": [{"type": "info", "text": "🔀 周六联动：若周六已拿下 m1245442960 则直接跳过；仅在未中标或 ≤25,000円 捡漏时出手"}]}, {"seq": 7, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "20:03:41", "jstTime": "21:03 JST", "isoDeadline": "2026-12-06T20:03:41+08:00", "priority": "🔥 主力练手", "priorityTier": "must", "auctionId": "q1254218674", "url": "https://auctions.yahoo.co.jp/jp/auction/q1254218674", "title": "创立20周年 D50 套件 (含罐式电机/免邮)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 9250, "currentText": "9,250円", "minCapYen": 38000, "maxCapYen": 42000, "capText": "38,000～42,000円", "defaultBidYen": 40000, "defaultStatus": "plan", "role": "开焊 C59 前的第一台 16番 蒸机练兵场", "alerts": []}, {"seq": 8, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:05:04", "jstTime": "22:05 JST", "isoDeadline": "2026-12-06T21:05:04+08:00", "priority": "✨ 新增推荐", "priorityTier": "new", "auctionId": "p1254336063", "url": "https://auctions.yahoo.co.jp/jp/auction/p1254336063", "title": "精装改灯版 スハニ31 成品 (天赏堂座椅+电容LED+Kadee钩)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 4100, "currentText": "4,100円", "minCapYen": 8500, "maxCapYen": 10000, "capText": "8,500～10,000円", "defaultBidYen": 10000, "defaultStatus": "plan", "role": "挂天赏堂 79618 跑夜景混列 + 改灯样板车", "alerts": [{"type": "danger", "text": "⚠️ 周日 20:00 前务必提前挂价！（与下一标 f1254223777 截标仅隔 17 秒）"}, {"type": "danger", "text": "📦 转运仓必换硬纸箱！保护精装改灯成品与细节件"}]}, {"seq": 9, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:05:21", "jstTime": "22:05 JST", "isoDeadline": "2026-12-06T21:05:21+08:00", "priority": "🔥 热身推荐", "priorityTier": "must", "auctionId": "f1254223777", "url": "https://auctions.yahoo.co.jp/jp/auction/f1254223777", "title": "① 九州 ホハ6760", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 7800, "currentText": "7,800円 (0出价)", "minCapYen": 7800, "maxCapYen": 9000, "capText": "7,800～9,000円", "defaultBidYen": 8500, "defaultStatus": "plan", "role": "16番未拆封（九州古典客车 ①）", "alerts": [{"type": "warn", "text": "⚡ 截标撞车提醒：仅比 p1254336063 晚 17 秒截标！"}]}, {"seq": 10, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:30:12", "jstTime": "22:30 JST", "isoDeadline": "2026-12-06T21:30:12+08:00", "priority": "🔥 热身推荐", "priorityTier": "must", "auctionId": "v1254225477", "url": "https://auctions.yahoo.co.jp/jp/auction/v1254225477", "title": "② 九州 ホロハ5910", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 7800, "currentText": "7,800円 (0出价)", "minCapYen": 7800, "maxCapYen": 9000, "capText": "7,800～9,000円", "defaultBidYen": 8500, "defaultStatus": "plan", "role": "16番未拆封（九州古典客车 ②）", "alerts": []}];
+    const MARKDOWN_EXPORT = "# 珊瑚模型 (Sango) 雅虎日拍竞标作战指南（12月2日—12月6日）\n\n## 一、 预算总览与轨距分布\n- **主力必争盘（共 7 标：🌟核心旗舰×1 + 🔥必拍/主力/热身×5 + ✨新增推荐×1）**\n  - 当前总价合计：`141,749 円`\n  - 建议出价上限区间：**`190,100 ～ 208,000 円`**\n- **可选捡漏与替补项（共 3 标：⚪可选 / 捡漏 / 替补）**\n  - `d1253925096` 8620 成品（上限 `22,000 円`）\n  - `g1254220048` 12mm 9600 成品（上限 `38,000 ～ 42,000 円`）\n  - `w1254223939` 老金盒 9600 套件（仅周六未中标替补，或 `≤25,000 円` 捡漏）\n- **轨距构成**：`16番 (16.5mm)` 共 8 标 ｜ `12mm (HO1067 / HOn3 1/2)` 共 2 标\n\n---\n\n## 二、 关键操作红线清单（必读）\n1. **【周三 12/02 合并运费】** `d1253925096`（19:17:18）与 `f1253936928`（19:29:52）为同一卖家，截标仅隔 12 分 34 秒，若同时拿下可合并运费。\n2. **【周四 12/03 严苛时效】** `f1254232919`（ホキ4200 套件）中标后须在 **50 小时内确认交易 / 60 小时内付款**。\n3. **【周六 12/05 决战联系 + 周日联动】** `m1245442960`（2016版 79618）中标后 **24 小时内必须发出首次联系**；若周六顺利拿下，周日 `w1254223939`（老金盒 9600）直接跳过。\n4. **【周日 12/06 提前挂价 + 17秒撞车 + 转运换箱】**\n   - `p1254336063`（改灯版 スハニ31）务必在 **周日 20:00 前提前挂价**，且入转运仓后 **必换硬纸箱**！\n   - 注意 `p1254336063`（21:05:04）与 `f1254223777`（21:05:21）截标仅相差 **17 秒**！\n\n---\n\n## 三、 按日截标日程明细（北京时间 / 日本时间）\n\n### 📅 12月2日（周三・明晚）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **19:17:18** (20:17) | ⚪ 可选 | [d1253925096](https://auctions.yahoo.co.jp/jp/auction/d1253925096) 创立15周年 8620 成品 (误标9800/双煤水车) | `16番` 16.5mm | 12,000円 | 22,000円 | 与下方客车同卖家可合并运费；练脱漆重喷 |\n| **19:29:52** (20:29) | 🔥 必拍 | [f1253936928](https://auctions.yahoo.co.jp/jp/auction/f1253936928) 双层顶客车 3辆涂装成品 (スハニ31+スハ32×2) | `16番` 16.5mm | 17,289円 | 27,000～30,000円 | 给 `16番 C59` / `D50` 配齐主力客列编组 |\n\n### 📅 12月3日（周四）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:50:45** (21:50) | 🔥 必拍 | [f1254232919](https://auctions.yahoo.co.jp/jp/auction/f1254232919) ホキ4200 漏斗货车套件 (含台车轮对) | `HO1067` 12mm | 510円 | 6,000～8,000円 | 12mm首焊练手 + 给 `12mm 79618` 挂货车；**⚠️ 60h内付款 / 50h内确认** |\n\n### 📅 12月4日（周五）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:50:00** (21:50) | ⚪ 可选捡漏 | [g1254220048](https://auctions.yahoo.co.jp/jp/auction/g1254220048) 9600形 原厂级涂装成品 (零海绵伤) | `HOn3 1/2` 12mm | 11,100円 | 38,000～42,000円 | 低价埋伏，作 12mm 跑车及 `79618` 装配参照 |\n\n### 📅 12月5日（周六・决战）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:25:33** (21:25) | 🌟 核心旗舰 | [m1245442960](https://auctions.yahoo.co.jp/jp/auction/m1245442960) 2016版 新キューロク `79618` 全套套件 | `16番` 16.5mm | 95,000円 (0出价) | 95,000円起拍卡点 (极限 100,000円) | 珊瑚最高工艺绝唱（做裸铜 `生地仕上げ`）；**⚠️ 24h内必须发首次联系** |\n\n### 📅 12月6日（周日・收官夜）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **19:57:58** (20:57) | ⚪ 替补备胎 | [w1254223939](https://auctions.yahoo.co.jp/jp/auction/w1254223939) 老金盒 9600 后期套件 (赠5包补品/免邮) | `16番` 16.5mm | 8,750円 | 仅周六未中标时拍 (或 ≤25,000円捡漏) | 周六已拿下 `m1245442960` 则直接跳过 |\n| **20:03:41** (21:03) | 🔥 主力练手 | [q1254218674](https://auctions.yahoo.co.jp/jp/auction/q1254218674) 创立20周年 D50 套件 (含罐式电机/免邮) | `16番` 16.5mm | 9,250円 | 38,000～42,000円 | 开焊 `C59` 前的第一台 16番 蒸机练兵场 |\n| **21:05:04** (22:05) | ✨ 新增推荐 | [p1254336063](https://auctions.yahoo.co.jp/jp/auction/p1254336063) 精装改灯版 スハニ31 成品 (天赏堂座椅+电容LED+Kadee钩) | `16番` 16.5mm | 4,100円 | 8,500～10,000円 | 挂天赏堂 `79618` 跑夜景混列 + 改灯样板车；**⚠️ 周日20:00前提前挂价 + 转运仓必换硬纸箱！** |\n| **21:05:21** (22:05) | 🔥 热身推荐 | ① [f1254223777](https://auctions.yahoo.co.jp/jp/auction/f1254223777) 九州 ホハ6760 | `16番` 16.5mm | 7,800円 (0出价) | 7,800～9,000円 | 16番未拆封（注意与上一标仅隔 17 秒！） |\n| **21:30:12** (22:30) | 🔥 热身推荐 | ② [v1254225477](https://auctions.yahoo.co.jp/jp/auction/v1254225477) 九州 ホロハ5910 | `16番` 16.5mm | 7,800円 (0出价) | 7,800～9,000円 | 16番未拆封 |\n";
+    const STORAGE_KEY = "sango_auction_202612_v1";
+
+    let state = {
+      theme: "light",
+      rate: 4.85,
+      filter: "all",
+      view: "cards",
+      search: "",
+      redlineCollapsed: false,
+      checks: {},
+      lots: {}
+    };
+
+    let toastTimer = null;
+
+    function initDefaultState() {
+      ITEMS.forEach(item => {
+        if (!state.lots[item.auctionId]) {
+          state.lots[item.auctionId] = {
+            status: item.defaultStatus,
+            bidYen: item.defaultBidYen
+          };
+        }
+      });
+    }
+
+    function applyTheme(theme) {
+      const t = theme === "dark" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      const meta = document.getElementById("themeColorMeta");
+      if (meta) {
+        meta.setAttribute("content", t === "dark" ? "#121418" : "#1b1e24");
+      }
+    }
+
+    function syncToolbarUI() {
+      document.querySelectorAll(".pill").forEach(p => {
+        p.classList.toggle("active", p.getAttribute("data-filter") === state.filter);
+      });
+      document.querySelectorAll(".view-btn").forEach(b => {
+        b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+      });
+      const searchEl = document.getElementById("searchInput");
+      if (searchEl && searchEl.value !== state.search) {
+        searchEl.value = state.search || "";
+      }
+      document.getElementById("searchClearBtn").classList.toggle("visible", !!(state.search && state.search.length));
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = Object.assign(state, parsed);
+        }
+      } catch (e) {}
+      initDefaultState();
+      applyTheme(state.theme || "light");
+      document.getElementById("rateInput").value = state.rate || 4.85;
+      syncToolbarUI();
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast(successMsg))
+          .catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "-9999px";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(ok ? successMsg : "复制失败，请长按手动复制");
+      } catch (e) {
+        showToast("复制失败，请长按手动复制");
+      }
+    }
+
+    function fmtYen(n) {
+      return Number(n || 0).toLocaleString("ja-JP") + "円";
+    }
+
+    function fmtCny(yen) {
+      const cny = Math.round((Number(yen || 0) / 100) * (Number(state.rate) || 4.85));
+      return "¥" + cny.toLocaleString("zh-CN");
+    }
+
+    function getPriorityBadgeClass(tier) {
+      if (tier === "flagship") return "badge-flagship";
+      if (tier === "must") return "badge-must";
+      if (tier === "new") return "badge-new";
+      return "badge-optional";
+    }
+
+    function matchesFilter(item) {
+      if (state.filter === "core" && !["flagship", "must", "new"].includes(item.priorityTier)) return false;
+      if (state.filter === "optional" && !["optional", "backup"].includes(item.priorityTier)) return false;
+      if (state.filter === "16.5mm" && item.gaugeGroup !== "16.5mm") return false;
+      if (state.filter === "12mm" && item.gaugeGroup !== "12mm") return false;
+      if (state.search.trim()) {
+        const q = state.search.trim().toLowerCase();
+        const hay = [item.auctionId, item.title, item.role, item.gaugeCode, item.gaugeMm, item.priority].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }
+
+    function renderAll() {
+      syncToolbarUI();
+      renderRedlines();
+      renderSummary();
+      renderCards();
+      renderTable();
+      updateCountdowns();
+    }
+
+    function renderRedlines() {
+      const panel = document.getElementById("redlinePanel");
+      const header = document.getElementById("redlineHeader");
+      const toggleBtn = document.getElementById("redlineToggleBtn");
+      const checkboxes = document.querySelectorAll("#redlineList input[type='checkbox']");
+      let checkedCount = 0;
+
+      checkboxes.forEach(chk => {
+        const key = chk.getAttribute("data-check");
+        chk.checked = !!state.checks[key];
+        if (chk.checked) checkedCount += 1;
+        chk.closest(".redline-item").classList.toggle("checked", chk.checked);
+      });
+
+      const prog = document.getElementById("redlineProgress");
+      prog.textContent = `${checkedCount} / ${checkboxes.length}`;
+      prog.classList.toggle("all-done", checkedCount === checkboxes.length);
+
+      const collapsed = !!state.redlineCollapsed;
+      panel.classList.toggle("collapsed", collapsed);
+      header.setAttribute("aria-expanded", String(!collapsed));
+      toggleBtn.textContent = collapsed ? "展开 ▼" : "收起 ▲";
+    }
+
+    function renderSummary() {
+      const rate = Number(state.rate) || 4.85;
+      const minCoreCny = Math.round((190100 / 100) * rate);
+      const maxCoreCny = Math.round((208000 / 100) * rate);
+      document.getElementById("coreCnySub").textContent =
+        `折合 ¥${minCoreCny.toLocaleString("zh-CN")} ～ ¥${maxCoreCny.toLocaleString("zh-CN")}`;
+
+      let plannedSum = 0;
+      let plannedCount = 0;
+      let wonSum = 0;
+      let wonCount = 0;
+
+      const flagshipWon = state.lots["m1245442960"] && state.lots["m1245442960"].status === "won";
+
+      ITEMS.forEach(item => {
+        const lotState = state.lots[item.auctionId];
+        const yen = Number(lotState.bidYen) || 0;
+        if (["plan", "bid", "won"].includes(lotState.status)) {
+          plannedSum += yen;
+          plannedCount += 1;
+        }
+        if (lotState.status === "won") {
+          wonSum += yen;
+          wonCount += 1;
+        }
+      });
+
+      document.getElementById("activeCount").textContent = plannedCount;
+      document.getElementById("plannedYenVal").textContent = fmtYen(plannedSum);
+      document.getElementById("plannedCnyVal").textContent = "≈ " + fmtCny(plannedSum);
+
+      document.getElementById("wonYenVal").textContent = `${fmtYen(wonSum)} (${wonCount}标)`;
+      document.getElementById("wonCnyVal").textContent = wonCount > 0
+        ? `折合 ${fmtCny(wonSum)}${flagshipWon ? " · 🌟79618已拿下！" : ""}`
+        : "中标后改为「🏆 已中标」即可统计";
+    }
+
+    function statusOptionsHtml(selected) {
+      const opts = [
+        ["plan", "🎯 计划参拍"],
+        ["bid", "⏳ 已挂价"],
+        ["won", "🏆 已中标"],
+        ["watch", "👀 观望待定"],
+        ["skip", "⏭️ 已跳过"]
+      ];
+      return opts.map(([val, label]) =>
+        `<option value="${val}" ${selected === val ? "selected" : ""}>${label}</option>`
+      ).join("");
+    }
+
+    function renderCards() {
+      const container = document.getElementById("cardsContainer");
+      const jumpBar = document.getElementById("dayJumpBar");
+      container.classList.toggle("hidden", state.view !== "cards");
+      if (state.view !== "cards") {
+        jumpBar.classList.add("hidden");
+        return;
+      }
+
+      const filtered = ITEMS.filter(matchesFilter);
+      if (filtered.length === 0) {
+        jumpBar.classList.add("hidden");
+        container.innerHTML = `<div class="kpi-card" style="margin-top:16px;text-align:center;color:var(--text-muted);">未找到匹配的拍品，请调整筛选条件。</div>`;
+        return;
+      }
+
+      const groups = [];
+      filtered.forEach(item => {
+        let g = groups.find(x => x.date === item.date);
+        if (!g) {
+          g = {
+            date: item.date,
+            dayShort: item.dayShort,
+            dayTitle: item.dayTitle,
+            dayTheme: item.dayTheme,
+            hasFlagship: false,
+            list: []
+          };
+          groups.push(g);
+        }
+        if (item.priorityTier === "flagship") g.hasFlagship = true;
+        g.list.push(item);
+      });
+
+      if (groups.length > 1) {
+        jumpBar.classList.remove("hidden");
+        jumpBar.innerHTML = `<span class="day-jump-label">快跳：</span>` + groups.map(g =>
+          `<a class="day-jump-chip ${g.hasFlagship ? "flagship-day" : ""}" href="#day-${g.date}">${g.dayShort} (${g.list.length})</a>`
+        ).join("");
+      } else {
+        jumpBar.classList.add("hidden");
+      }
+
+      const flagshipWon = state.lots["m1245442960"] && state.lots["m1245442960"].status === "won";
+
+      container.innerHTML = groups.map(g => {
+        const cardsHtml = g.list.map(item => {
+          const lotState = state.lots[item.auctionId];
+          const gaugeClass = item.gaugeGroup === "16.5mm" ? "badge-gauge-16" : "badge-gauge-12";
+          const cardClasses = [
+            "lot-card",
+            `tier-${item.priorityTier}`,
+            `status-${lotState.status}`
+          ].join(" ");
+
+          let dynamicBanner = "";
+          if (item.auctionId === "w1254223939" && flagshipWon && lotState.status !== "skip") {
+            dynamicBanner = `<div class="alert-box alert-danger">🛑 联动提醒：您已标记拿下周六旗舰 m1245442960，按原计划本标可直接改为「已跳过」！</div>`;
+          }
+
+          const alertsHtml = item.alerts.map(a =>
+            `<div class="alert-box alert-${a.type}">${a.text}</div>`
+          ).join("");
+
+          return `
+            <article class="${cardClasses}" data-id="${item.auctionId}">
+              <div class="time-col">
+                <div class="time-main">
+                  <div class="cst-time">${item.cstTime}</div>
+                  <div class="jst-time">北京时间 (${item.jstTime})</div>
+                </div>
+                <div class="countdown-pill" data-cd="${item.isoDeadline}">计算中...</div>
+              </div>
+
+              <div class="content-col">
+                <div class="badges-row">
+                  <span class="badge ${getPriorityBadgeClass(item.priorityTier)}">${item.priority}</span>
+                  <span class="badge ${gaugeClass}">${item.gaugeCode} · ${item.gaugeMm}</span>
+                </div>
+                <div class="lot-title">${item.title}</div>
+                <div class="link-row">
+                  <a class="yahoo-link" href="${item.url}" target="_blank" rel="noopener noreferrer">
+                    🔗 雅虎直达 ${item.auctionId} ↗
+                  </a>
+                  <button type="button" class="copy-id-btn" data-copy="${item.auctionId}">复制编号</button>
+                </div>
+                <div class="role-text"><strong>核心定位：</strong>${item.role}</div>
+                ${dynamicBanner}
+                ${alertsHtml}
+              </div>
+
+              <div class="price-col">
+                <div class="price-line">
+                  <span class="price-label">当前价</span>
+                  <span class="price-current">${item.currentText}</span>
+                </div>
+                <div class="price-line">
+                  <span class="price-label">建议上限</span>
+                  <span class="price-cap">${item.capText}</span>
+                </div>
+                <div class="tracker-divider"></div>
+                <div class="tracker-controls">
+                  <select class="status-select" data-status-id="${item.auctionId}" aria-label="${item.title} 参拍状态">
+                    ${statusOptionsHtml(lotState.status)}
+                  </select>
+                  <input type="number" inputmode="numeric" step="500" min="0" class="bid-input" data-bid-id="${item.auctionId}" value="${lotState.bidYen}" title="拟出价或成交价(日元)" aria-label="${item.title} 拟出价日元" />
+                </div>
+                <div class="cny-hint" data-cny-hint="${item.auctionId}">预算折算：${fmtCny(lotState.bidYen)}</div>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        return `
+          <section class="day-section" id="day-${g.date}">
+            <div class="day-header">
+              <div class="day-title">📅 ${g.dayTitle}</div>
+              <div class="day-theme">${g.dayTheme}</div>
+            </div>
+            <div class="lot-list">${cardsHtml}</div>
+          </section>
+        `;
+      }).join("");
+    }
+
+    function renderTable() {
+      const wrap = document.getElementById("tableContainer");
+      const hint = document.getElementById("tableHint");
+      const isTable = state.view === "table";
+      wrap.classList.toggle("hidden", !isTable);
+      hint.classList.toggle("hidden", !isTable);
+      if (!isTable) return;
+
+      const filtered = ITEMS.filter(matchesFilter);
+      const tbody = document.getElementById("tableBody");
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="9" style="text-align:center;color:var(--text-muted);padding:24px;">未找到匹配的拍品，请调整筛选条件。</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(item => {
+        const lotState = state.lots[item.auctionId];
+        const gaugeClass = item.gaugeGroup === "16.5mm" ? "badge-gauge-16" : "badge-gauge-12";
+        const alertNotes = item.alerts.map(a => `<div style="margin-top:4px;font-size:12px;color:var(--crimson);font-weight:600;">${a.text}</div>`).join("");
+
+        return `
+          <tr class="status-${lotState.status}">
+            <td style="white-space:nowrap;">
+              <div style="font-weight:700;">${item.dayTitle.replace("（", " (").replace("）", ")")}</div>
+              <div style="font-family:var(--mono);font-size:15px;font-weight:700;">${item.cstTime} <span style="font-size:12px;color:var(--text-muted);font-weight:400;">(${item.jstTime})</span></div>
+            </td>
+            <td style="white-space:nowrap;">
+              <span class="countdown-pill" data-cd="${item.isoDeadline}">--</span>
+            </td>
+            <td style="white-space:nowrap;">
+              <span class="badge ${getPriorityBadgeClass(item.priorityTier)}">${item.priority}</span>
+            </td>
+            <td>
+              <div style="font-weight:700;margin-bottom:4px;">${item.title}</div>
+              <a class="yahoo-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.auctionId} ↗</a>
+              <button type="button" class="copy-id-btn" data-copy="${item.auctionId}" style="margin-left:4px;">复制</button>
+            </td>
+            <td style="white-space:nowrap;">
+              <span class="badge ${gaugeClass}">${item.gaugeCode} · ${item.gaugeMm}</span>
+            </td>
+            <td style="font-family:var(--mono);white-space:nowrap;">${item.currentText}</td>
+            <td style="font-family:var(--mono);font-weight:700;color:var(--crimson);">${item.capText}</td>
+            <td>
+              <div>${item.role}</div>
+              ${alertNotes}
+            </td>
+            <td style="min-width:210px;">
+              <div style="display:flex;gap:6px;margin-bottom:4px;">
+                <select class="status-select" data-status-id="${item.auctionId}" style="flex:1;">
+                  ${statusOptionsHtml(lotState.status)}
+                </select>
+                <input type="number" inputmode="numeric" step="500" min="0" class="bid-input" data-bid-id="${item.auctionId}" value="${lotState.bidYen}" style="width:98px;" />
+              </div>
+              <div class="cny-hint" data-cny-hint="${item.auctionId}">${fmtCny(lotState.bidYen)}</div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function formatDiff(ms) {
+      if (ms <= 0) return { text: "已截标", cls: "ended" };
+      const totalSec = Math.floor(ms / 1000);
+      const d = Math.floor(totalSec / 86400);
+      const h = Math.floor((totalSec % 86400) / 3600);
+      const m = Math.floor((totalSec % 3600) / 60);
+      const s = totalSec % 60;
+      const hh = String(h).padStart(2, "0");
+      const mm = String(m).padStart(2, "0");
+      const ss = String(s).padStart(2, "0");
+      const text = d > 0 ? `剩 ${d}天 ${hh}:${mm}:${ss}` : `剩 ${hh}:${mm}:${ss}`;
+      let cls = "";
+      if (ms < 3600 * 1000) cls = "urgent";
+      else if (ms < 6 * 3600 * 1000) cls = "soon";
+      return { text, cls };
+    }
+
+    function updateCountdowns() {
+      const now = new Date();
+      const cstStr = new Intl.DateTimeFormat("zh-CN", {
+        timeZone: "Asia/Shanghai",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+      }).format(now);
+      const jstStr = new Intl.DateTimeFormat("ja-JP", {
+        timeZone: "Asia/Tokyo",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+      }).format(now);
+
+      document.getElementById("liveClock").innerHTML =
+        `<span>${cstStr} CST</span><span class="clock-sep">/</span><span>${jstStr} JST</span>`;
+
+      document.querySelectorAll("[data-cd]").forEach(el => {
+        const target = new Date(el.getAttribute("data-cd")).getTime();
+        const res = formatDiff(target - now.getTime());
+        el.textContent = res.text;
+        el.className = "countdown-pill" + (res.cls ? " " + res.cls : "");
+      });
+
+      const upcoming = ITEMS
+        .filter(it => state.lots[it.auctionId].status !== "skip" && new Date(it.isoDeadline).getTime() > now.getTime())
+        .sort((a, b) => new Date(a.isoDeadline) - new Date(b.isoDeadline));
+
+      if (upcoming.length > 0) {
+        const next = upcoming[0];
+        const diff = formatDiff(new Date(next.isoDeadline).getTime() - now.getTime());
+        document.getElementById("nextLotId").textContent = next.auctionId;
+        document.getElementById("nextCountdown").textContent = diff.text.replace("剩 ", "");
+        document.getElementById("nextLotTitle").textContent = `${next.dayShort} ${next.cstTime} · ${next.title}`;
+      } else {
+        document.getElementById("nextLotId").textContent = "DONE";
+        document.getElementById("nextCountdown").textContent = "全部已截标";
+        document.getElementById("nextLotTitle").textContent = "本轮 12/02–12/06 竞拍日程已结束";
+      }
+    }
+
+    // Event Delegation
+    document.addEventListener("click", e => {
+      const copyBtn = e.target.closest("[data-copy]");
+      if (copyBtn) {
+        const id = copyBtn.getAttribute("data-copy");
+        copyText(id, `已复制拍品编号: ${id}`);
+        return;
+      }
+
+      const pill = e.target.closest(".pill");
+      if (pill) {
+        state.filter = pill.getAttribute("data-filter");
+        saveState();
+        renderAll();
+        return;
+      }
+
+      const viewBtn = e.target.closest(".view-btn");
+      if (viewBtn) {
+        state.view = viewBtn.getAttribute("data-view");
+        saveState();
+        renderAll();
+        return;
+      }
+    });
+
+    function toggleRedlinePanel() {
+      state.redlineCollapsed = !state.redlineCollapsed;
+      saveState();
+      renderRedlines();
+    }
+
+    document.getElementById("redlineHeader").addEventListener("click", toggleRedlinePanel);
+    document.getElementById("redlineHeader").addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        toggleRedlinePanel();
+      }
+    });
+
+    document.addEventListener("input", e => {
+      if (e.target.matches("[data-bid-id]")) {
+        const id = e.target.getAttribute("data-bid-id");
+        const val = Number(e.target.value) || 0;
+        state.lots[id].bidYen = val;
+        saveState();
+        renderSummary();
+        document.querySelectorAll(`[data-cny-hint="${id}"]`).forEach(hint => {
+          hint.textContent = (state.view === "cards" ? "预算折算：" : "") + fmtCny(val);
+        });
+      }
+    });
+
+    document.addEventListener("change", e => {
+      if (e.target.matches("[data-status-id]")) {
+        const id = e.target.getAttribute("data-status-id");
+        state.lots[id].status = e.target.value;
+        saveState();
+        renderAll();
+      } else if (e.target.matches("[data-bid-id]")) {
+        const id = e.target.getAttribute("data-bid-id");
+        state.lots[id].bidYen = Number(e.target.value) || 0;
+        saveState();
+        renderAll();
+      } else if (e.target.matches("[data-check]")) {
+        const key = e.target.getAttribute("data-check");
+        state.checks[key] = e.target.checked;
+        saveState();
+        renderRedlines();
+      }
+    });
+
+    document.getElementById("rateInput").addEventListener("input", e => {
+      state.rate = Number(e.target.value) || 4.85;
+      saveState();
+      renderSummary();
+      document.querySelectorAll("[data-cny-hint]").forEach(hint => {
+        const id = hint.getAttribute("data-cny-hint");
+        const yen = state.lots[id] ? state.lots[id].bidYen : 0;
+        hint.textContent = (state.view === "cards" ? "预算折算：" : "") + fmtCny(yen);
+      });
+    });
+
+    const searchInputEl = document.getElementById("searchInput");
+    searchInputEl.addEventListener("input", e => {
+      state.search = e.target.value || "";
+      document.getElementById("searchClearBtn").classList.toggle("visible", !!state.search.length);
+      renderCards();
+      renderTable();
+      updateCountdowns();
+    });
+
+    document.getElementById("searchClearBtn").addEventListener("click", () => {
+      state.search = "";
+      searchInputEl.value = "";
+      document.getElementById("searchClearBtn").classList.remove("visible");
+      renderCards();
+      renderTable();
+      updateCountdowns();
+      searchInputEl.focus();
+    });
+
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      applyTheme(state.theme);
+      saveState();
+    });
+
+    document.getElementById("copyMdBtn").addEventListener("click", () => {
+      copyText(MARKDOWN_EXPORT, "✅ 已复制完整 Markdown 版（可直接粘贴至笔记软件）");
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (!window.confirm("确定要恢复所有拍品的默认参拍状态、出价与核对表吗？")) {
+        return;
+      }
+      localStorage.removeItem(STORAGE_KEY);
+      state.lots = {};
+      state.checks = {};
+      state.redlineCollapsed = false;
+      initDefaultState();
+      saveState();
+      renderAll();
+      showToast("已恢复初始默认参拍状态");
+    });
+
+    const backTopBtn = document.getElementById("backTopBtn");
+    window.addEventListener("scroll", () => {
+      backTopBtn.classList.toggle("show", window.scrollY > 360);
+    }, { passive: true });
+    backTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    loadState();
+    renderAll();
+    setInterval(updateCountdowns, 1000);
+  </script>
+</body>
+</html>
