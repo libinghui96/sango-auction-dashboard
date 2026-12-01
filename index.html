@@ -370,7 +370,7 @@
 
     .redline-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
       margin-top: 12px;
     }
@@ -1456,7 +1456,7 @@
       <div class="hero-title-group">
         <div class="brand-tag">🚂 SANGO MODEL · 珊瑚模型 雅虎日拍作战室</div>
         <h1>12月2日—12月6日 竞拍截标日程与预算看板</h1>
-        <p class="hero-sub">涵盖 16番 (16.5mm) 与 12mm (HO1067 / HOn3½) 共 10 标拍品 · 支持雅虎直达、实时倒计时与参拍状态追踪</p>
+        <p class="hero-sub">涵盖 16番 (16.5mm) 与 12mm (HO1067) 共 7 标主力拍品 · 支持雅虎直达、实时倒计时与参拍状态追踪</p>
       </div>
       <div class="clock-panel">
         <div class="clock-box">
@@ -1522,22 +1522,18 @@
       <div class="redline-header" id="redlineHeader" role="button" tabindex="0" aria-expanded="true" aria-controls="redlineList">
         <div class="redline-header-left">
           <h2>⚠️ 关键操作红线与避坑核对表</h2>
-          <span class="redline-progress" id="redlineProgress">0 / 4</span>
+          <span class="redline-progress" id="redlineProgress">0 / 3</span>
         </div>
         <button type="button" class="redline-toggle-btn" id="redlineToggleBtn">收起 ▲</button>
       </div>
       <div class="redline-grid" id="redlineList">
-        <label class="redline-item">
-          <input type="checkbox" data-check="chk1" />
-          <span><strong>【周三 12/02 合并运费】</strong> <code>d1253925096</code> (19:17) 与 <code>f1253936928</code> (19:29) 为同卖家，若同中记得申请合并运费。</span>
-        </label>
         <label class="redline-item">
           <input type="checkbox" data-check="chk2" />
           <span><strong>【周四 12/03 严苛付款时效】</strong> <code>f1254232919</code> ホキ4200 中标后必须在 <strong>50h内确认 / 60h内付款</strong>！</span>
         </label>
         <label class="redline-item">
           <input type="checkbox" data-check="chk3" />
-          <span><strong>【周六 12/05 决战旗舰联系】</strong> <code>m1245442960</code> 新キューロク 79618 中标后 <strong>24h内必须发首次联系</strong>；拿下则周日跳过 <code>w1254223939</code>。</span>
+          <span><strong>【周六 12/05 决战旗舰联系】</strong> <code>m1245442960</code> 新キューロク 79618 中标后 <strong>24h内必须发首次联系</strong>！</span>
         </label>
         <label class="redline-item">
           <input type="checkbox" data-check="chk4" />
@@ -1549,11 +1545,10 @@
     <!-- Toolbar -->
     <section class="toolbar">
       <div class="filter-pills" id="filterPills">
-        <button class="pill active" data-filter="all">全部拍品 (10标)</button>
-        <button class="pill" data-filter="core">🌟🔥✨ 核心主力 (7标)</button>
-        <button class="pill" data-filter="optional">⚪ 可选/替补 (3标)</button>
-        <button class="pill" data-filter="16.5mm">16番 16.5mm (8标)</button>
-        <button class="pill" data-filter="12mm">12mm HO1067/HOn3½ (2标)</button>
+        <button class="pill active" data-filter="all">全部拍品 (7标)</button>
+        <button class="pill" data-filter="flagship">🌟 核心旗舰 (1标)</button>
+        <button class="pill" data-filter="16.5mm">16番 16.5mm (6标)</button>
+        <button class="pill" data-filter="12mm">12mm HO1067 (1标)</button>
       </div>
       <div class="toolbar-right">
         <div class="search-wrap">
@@ -1599,8 +1594,8 @@
   <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
 
   <script>
-    const ITEMS = [{"seq": 1, "date": "2026-12-02", "dayShort": "12/02 周三", "dayTitle": "12月2日（周三・明晚）", "dayTheme": "第一夜 · 16番客列主力编组 & 同卖家合并运费机会", "cstTime": "19:17:18", "jstTime": "20:17 JST", "isoDeadline": "2026-12-02T19:17:18+08:00", "priority": "⚪ 可选", "priorityTier": "optional", "auctionId": "d1253925096", "url": "https://auctions.yahoo.co.jp/jp/auction/d1253925096", "title": "创立15周年 8620 成品 (误标9800/双煤水车)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 12000, "currentText": "12,000円", "minCapYen": 22000, "maxCapYen": 22000, "capText": "22,000円", "defaultBidYen": 22000, "defaultStatus": "watch", "role": "与下方客车同卖家可合并运费；练脱漆重喷", "alerts": [{"type": "info", "text": "📦 同卖家提示：与 19:29:52 截标的 f1253936928 双层顶客车同卖家，若同中可合并运费"}]}, {"seq": 2, "date": "2026-12-02", "dayShort": "12/02 周三", "dayTitle": "12月2日（周三・明晚）", "dayTheme": "第一夜 · 16番客列主力编组 & 同卖家合并运费机会", "cstTime": "19:29:52", "jstTime": "20:29 JST", "isoDeadline": "2026-12-02T19:29:52+08:00", "priority": "🔥 必拍", "priorityTier": "must", "auctionId": "f1253936928", "url": "https://auctions.yahoo.co.jp/jp/auction/f1253936928", "title": "双层顶客车 3辆涂装成品 (スハニ31+スハ32×2)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 17289, "currentText": "17,289円", "minCapYen": 27000, "maxCapYen": 30000, "capText": "27,000～30,000円", "defaultBidYen": 30000, "defaultStatus": "plan", "role": "给 16番 C59 / D50 配齐主力客列编组", "alerts": [{"type": "info", "text": "📦 与上方 d1253925096 同卖家（截标相隔 12分34秒）"}]}, {"seq": 3, "date": "2026-12-03", "dayShort": "12/03 周四", "dayTitle": "12月3日（周四）", "dayTheme": "第二夜 · 12mm 首焊练手货车（注意严苛交易时效）", "cstTime": "20:50:45", "jstTime": "21:50 JST", "isoDeadline": "2026-12-03T20:50:45+08:00", "priority": "🔥 必拍", "priorityTier": "must", "auctionId": "f1254232919", "url": "https://auctions.yahoo.co.jp/jp/auction/f1254232919", "title": "ホキ4200 漏斗货车套件 (含台车轮对)", "gaugeCode": "HO1067", "gaugeMm": "12mm", "gaugeGroup": "12mm", "currentYen": 510, "currentText": "510円", "minCapYen": 6000, "maxCapYen": 8000, "capText": "6,000～8,000円", "defaultBidYen": 8000, "defaultStatus": "plan", "role": "12mm首焊练手 + 给 12mm 79618 挂货车", "alerts": [{"type": "danger", "text": "⏰ 严苛时效红线：中标后须 50h 内确认交易 / 60h 内完成付款！"}]}, {"seq": 4, "date": "2026-12-04", "dayShort": "12/04 周五", "dayTitle": "12月4日（周五）", "dayTheme": "第三夜 · 12mm 原厂涂装成品低价埋伏", "cstTime": "20:50:00", "jstTime": "21:50 JST", "isoDeadline": "2026-12-04T20:50:00+08:00", "priority": "⚪ 可选捡漏", "priorityTier": "optional", "auctionId": "g1254220048", "url": "https://auctions.yahoo.co.jp/jp/auction/g1254220048", "title": "9600形 原厂级涂装成品 (零海绵伤)", "gaugeCode": "HOn3 1/2", "gaugeMm": "12mm", "gaugeGroup": "12mm", "currentYen": 11100, "currentText": "11,100円", "minCapYen": 38000, "maxCapYen": 42000, "capText": "38,000～42,000円", "defaultBidYen": 40000, "defaultStatus": "watch", "role": "低价埋伏，作 12mm 跑车及 79618 装配参照", "alerts": []}, {"seq": 5, "date": "2026-12-05", "dayShort": "12/05 周六🌟", "dayTitle": "12月5日（周六・决战）", "dayTheme": "第四夜 · 决战之夜！珊瑚最高工艺绝唱 2016版 79618", "cstTime": "20:25:33", "jstTime": "21:25 JST", "isoDeadline": "2026-12-05T20:25:33+08:00", "priority": "🌟 核心旗舰", "priorityTier": "flagship", "auctionId": "m1245442960", "url": "https://auctions.yahoo.co.jp/jp/auction/m1245442960", "title": "2016版 新キューロク 79618 全套套件", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 95000, "currentText": "95,000円 (0出价)", "minCapYen": 95000, "maxCapYen": 100000, "capText": "95,000円起拍卡点 (极限 100,000円)", "defaultBidYen": 95000, "defaultStatus": "plan", "role": "珊瑚最高工艺绝唱（做裸铜 生地仕上げ）", "alerts": [{"type": "danger", "text": "🚨 决战时效红线：中标后 24h 内必须发出首次联系！"}, {"type": "warn", "text": "🎯 卡点策略：当前 0 出价，95,000円 起拍卡点（死守极限上限 100,000円）"}]}, {"seq": 6, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "19:57:58", "jstTime": "20:57 JST", "isoDeadline": "2026-12-06T19:57:58+08:00", "priority": "⚪ 替补备胎", "priorityTier": "backup", "auctionId": "w1254223939", "url": "https://auctions.yahoo.co.jp/jp/auction/w1254223939", "title": "老金盒 9600 后期套件 (赠5包补品/免邮)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 8750, "currentText": "8,750円", "minCapYen": 0, "maxCapYen": 25000, "capText": "仅周六未中标时拍 (或 ≤25,000円捡漏)", "defaultBidYen": 25000, "defaultStatus": "watch", "role": "周六已拿下 m1245442960 则直接跳过", "alerts": [{"type": "info", "text": "🔀 周六联动：若周六已拿下 m1245442960 则直接跳过；仅在未中标或 ≤25,000円 捡漏时出手"}]}, {"seq": 7, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "20:03:41", "jstTime": "21:03 JST", "isoDeadline": "2026-12-06T20:03:41+08:00", "priority": "🔥 主力练手", "priorityTier": "must", "auctionId": "q1254218674", "url": "https://auctions.yahoo.co.jp/jp/auction/q1254218674", "title": "创立20周年 D50 套件 (含罐式电机/免邮)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 9250, "currentText": "9,250円", "minCapYen": 38000, "maxCapYen": 42000, "capText": "38,000～42,000円", "defaultBidYen": 40000, "defaultStatus": "plan", "role": "开焊 C59 前的第一台 16番 蒸机练兵场", "alerts": []}, {"seq": 8, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:05:04", "jstTime": "22:05 JST", "isoDeadline": "2026-12-06T21:05:04+08:00", "priority": "✨ 新增推荐", "priorityTier": "new", "auctionId": "p1254336063", "url": "https://auctions.yahoo.co.jp/jp/auction/p1254336063", "title": "精装改灯版 スハニ31 成品 (天赏堂座椅+电容LED+Kadee钩)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 4100, "currentText": "4,100円", "minCapYen": 8500, "maxCapYen": 10000, "capText": "8,500～10,000円", "defaultBidYen": 10000, "defaultStatus": "plan", "role": "挂天赏堂 79618 跑夜景混列 + 改灯样板车", "alerts": [{"type": "danger", "text": "⚠️ 周日 20:00 前务必提前挂价！（与下一标 f1254223777 截标仅隔 17 秒）"}, {"type": "danger", "text": "📦 转运仓必换硬纸箱！保护精装改灯成品与细节件"}]}, {"seq": 9, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:05:21", "jstTime": "22:05 JST", "isoDeadline": "2026-12-06T21:05:21+08:00", "priority": "🔥 热身推荐", "priorityTier": "must", "auctionId": "f1254223777", "url": "https://auctions.yahoo.co.jp/jp/auction/f1254223777", "title": "① 九州 ホハ6760", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 7800, "currentText": "7,800円 (0出价)", "minCapYen": 7800, "maxCapYen": 9000, "capText": "7,800～9,000円", "defaultBidYen": 8500, "defaultStatus": "plan", "role": "16番未拆封（九州古典客车 ①）", "alerts": [{"type": "warn", "text": "⚡ 截标撞车提醒：仅比 p1254336063 晚 17 秒截标！"}]}, {"seq": 10, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第五夜 · 5标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:30:12", "jstTime": "22:30 JST", "isoDeadline": "2026-12-06T21:30:12+08:00", "priority": "🔥 热身推荐", "priorityTier": "must", "auctionId": "v1254225477", "url": "https://auctions.yahoo.co.jp/jp/auction/v1254225477", "title": "② 九州 ホロハ5910", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 7800, "currentText": "7,800円 (0出价)", "minCapYen": 7800, "maxCapYen": 9000, "capText": "7,800～9,000円", "defaultBidYen": 8500, "defaultStatus": "plan", "role": "16番未拆封（九州古典客车 ②）", "alerts": []}];
-    const MARKDOWN_EXPORT = "# 珊瑚模型 (Sango) 雅虎日拍竞标作战指南（12月2日—12月6日）\n\n## 一、 预算总览与轨距分布\n- **主力必争盘（共 7 标：🌟核心旗舰×1 + 🔥必拍/主力/热身×5 + ✨新增推荐×1）**\n  - 当前总价合计：`141,749 円`\n  - 建议出价上限区间：**`190,100 ～ 208,000 円`**\n- **可选捡漏与替补项（共 3 标：⚪可选 / 捡漏 / 替补）**\n  - `d1253925096` 8620 成品（上限 `22,000 円`）\n  - `g1254220048` 12mm 9600 成品（上限 `38,000 ～ 42,000 円`）\n  - `w1254223939` 老金盒 9600 套件（仅周六未中标替补，或 `≤25,000 円` 捡漏）\n- **轨距构成**：`16番 (16.5mm)` 共 8 标 ｜ `12mm (HO1067 / HOn3 1/2)` 共 2 标\n\n---\n\n## 二、 关键操作红线清单（必读）\n1. **【周三 12/02 合并运费】** `d1253925096`（19:17:18）与 `f1253936928`（19:29:52）为同一卖家，截标仅隔 12 分 34 秒，若同时拿下可合并运费。\n2. **【周四 12/03 严苛时效】** `f1254232919`（ホキ4200 套件）中标后须在 **50 小时内确认交易 / 60 小时内付款**。\n3. **【周六 12/05 决战联系 + 周日联动】** `m1245442960`（2016版 79618）中标后 **24 小时内必须发出首次联系**；若周六顺利拿下，周日 `w1254223939`（老金盒 9600）直接跳过。\n4. **【周日 12/06 提前挂价 + 17秒撞车 + 转运换箱】**\n   - `p1254336063`（改灯版 スハニ31）务必在 **周日 20:00 前提前挂价**，且入转运仓后 **必换硬纸箱**！\n   - 注意 `p1254336063`（21:05:04）与 `f1254223777`（21:05:21）截标仅相差 **17 秒**！\n\n---\n\n## 三、 按日截标日程明细（北京时间 / 日本时间）\n\n### 📅 12月2日（周三・明晚）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **19:17:18** (20:17) | ⚪ 可选 | [d1253925096](https://auctions.yahoo.co.jp/jp/auction/d1253925096) 创立15周年 8620 成品 (误标9800/双煤水车) | `16番` 16.5mm | 12,000円 | 22,000円 | 与下方客车同卖家可合并运费；练脱漆重喷 |\n| **19:29:52** (20:29) | 🔥 必拍 | [f1253936928](https://auctions.yahoo.co.jp/jp/auction/f1253936928) 双层顶客车 3辆涂装成品 (スハニ31+スハ32×2) | `16番` 16.5mm | 17,289円 | 27,000～30,000円 | 给 `16番 C59` / `D50` 配齐主力客列编组 |\n\n### 📅 12月3日（周四）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:50:45** (21:50) | 🔥 必拍 | [f1254232919](https://auctions.yahoo.co.jp/jp/auction/f1254232919) ホキ4200 漏斗货车套件 (含台车轮对) | `HO1067` 12mm | 510円 | 6,000～8,000円 | 12mm首焊练手 + 给 `12mm 79618` 挂货车；**⚠️ 60h内付款 / 50h内确认** |\n\n### 📅 12月4日（周五）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:50:00** (21:50) | ⚪ 可选捡漏 | [g1254220048](https://auctions.yahoo.co.jp/jp/auction/g1254220048) 9600形 原厂级涂装成品 (零海绵伤) | `HOn3 1/2` 12mm | 11,100円 | 38,000～42,000円 | 低价埋伏，作 12mm 跑车及 `79618` 装配参照 |\n\n### 📅 12月5日（周六・决战）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:25:33** (21:25) | 🌟 核心旗舰 | [m1245442960](https://auctions.yahoo.co.jp/jp/auction/m1245442960) 2016版 新キューロク `79618` 全套套件 | `16番` 16.5mm | 95,000円 (0出价) | 95,000円起拍卡点 (极限 100,000円) | 珊瑚最高工艺绝唱（做裸铜 `生地仕上げ`）；**⚠️ 24h内必须发首次联系** |\n\n### 📅 12月6日（周日・收官夜）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **19:57:58** (20:57) | ⚪ 替补备胎 | [w1254223939](https://auctions.yahoo.co.jp/jp/auction/w1254223939) 老金盒 9600 后期套件 (赠5包补品/免邮) | `16番` 16.5mm | 8,750円 | 仅周六未中标时拍 (或 ≤25,000円捡漏) | 周六已拿下 `m1245442960` 则直接跳过 |\n| **20:03:41** (21:03) | 🔥 主力练手 | [q1254218674](https://auctions.yahoo.co.jp/jp/auction/q1254218674) 创立20周年 D50 套件 (含罐式电机/免邮) | `16番` 16.5mm | 9,250円 | 38,000～42,000円 | 开焊 `C59` 前的第一台 16番 蒸机练兵场 |\n| **21:05:04** (22:05) | ✨ 新增推荐 | [p1254336063](https://auctions.yahoo.co.jp/jp/auction/p1254336063) 精装改灯版 スハニ31 成品 (天赏堂座椅+电容LED+Kadee钩) | `16番` 16.5mm | 4,100円 | 8,500～10,000円 | 挂天赏堂 `79618` 跑夜景混列 + 改灯样板车；**⚠️ 周日20:00前提前挂价 + 转运仓必换硬纸箱！** |\n| **21:05:21** (22:05) | 🔥 热身推荐 | ① [f1254223777](https://auctions.yahoo.co.jp/jp/auction/f1254223777) 九州 ホハ6760 | `16番` 16.5mm | 7,800円 (0出价) | 7,800～9,000円 | 16番未拆封（注意与上一标仅隔 17 秒！） |\n| **21:30:12** (22:30) | 🔥 热身推荐 | ② [v1254225477](https://auctions.yahoo.co.jp/jp/auction/v1254225477) 九州 ホロハ5910 | `16番` 16.5mm | 7,800円 (0出价) | 7,800～9,000円 | 16番未拆封 |\n";
+    const ITEMS = [{"seq": 1, "date": "2026-12-02", "dayShort": "12/02 周三", "dayTitle": "12月2日（周三・明晚）", "dayTheme": "第一夜 · 16番客列主力编组", "cstTime": "19:29:52", "jstTime": "20:29 JST", "isoDeadline": "2026-12-02T19:29:52+08:00", "priority": "🔥 必拍", "priorityTier": "must", "auctionId": "f1253936928", "url": "https://auctions.yahoo.co.jp/jp/auction/f1253936928", "title": "双层顶客车 3辆涂装成品 (スハニ31+スハ32×2)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 17289, "currentText": "17,289円", "minCapYen": 27000, "maxCapYen": 30000, "capText": "27,000～30,000円", "defaultBidYen": 30000, "defaultStatus": "plan", "role": "给 16番 C59 / D50 配齐主力客列编组", "alerts": []}, {"seq": 2, "date": "2026-12-03", "dayShort": "12/03 周四", "dayTitle": "12月3日（周四）", "dayTheme": "第二夜 · 12mm 首焊练手货车（注意严苛交易时效）", "cstTime": "20:50:45", "jstTime": "21:50 JST", "isoDeadline": "2026-12-03T20:50:45+08:00", "priority": "🔥 必拍", "priorityTier": "must", "auctionId": "f1254232919", "url": "https://auctions.yahoo.co.jp/jp/auction/f1254232919", "title": "ホキ4200 漏斗货车套件 (含台车轮对)", "gaugeCode": "HO1067", "gaugeMm": "12mm", "gaugeGroup": "12mm", "currentYen": 510, "currentText": "510円", "minCapYen": 6000, "maxCapYen": 8000, "capText": "6,000～8,000円", "defaultBidYen": 8000, "defaultStatus": "plan", "role": "12mm首焊练手 + 给 12mm 79618 挂货车", "alerts": [{"type": "danger", "text": "⏰ 严苛时效红线：中标后须 50h 内确认交易 / 60h 内完成付款！"}]}, {"seq": 3, "date": "2026-12-05", "dayShort": "12/05 周六🌟", "dayTitle": "12月5日（周六・决战）", "dayTheme": "第三夜 · 决战之夜！珊瑚最高工艺绝唱 2016版 79618", "cstTime": "20:25:33", "jstTime": "21:25 JST", "isoDeadline": "2026-12-05T20:25:33+08:00", "priority": "🌟 核心旗舰", "priorityTier": "flagship", "auctionId": "m1245442960", "url": "https://auctions.yahoo.co.jp/jp/auction/m1245442960", "title": "2016版 新キューロク 79618 全套套件", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 95000, "currentText": "95,000円 (0出价)", "minCapYen": 95000, "maxCapYen": 100000, "capText": "95,000円起拍卡点 (极限 100,000円)", "defaultBidYen": 95000, "defaultStatus": "plan", "role": "珊瑚最高工艺绝唱（做裸铜 生地仕上げ）", "alerts": [{"type": "danger", "text": "🚨 决战时效红线：中标后 24h 内必须发出首次联系！"}, {"type": "warn", "text": "🎯 卡点策略：当前 0 出价，95,000円 起拍卡点（死守极限上限 100,000円）"}]}, {"seq": 4, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第四夜 · 4标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "20:03:41", "jstTime": "21:03 JST", "isoDeadline": "2026-12-06T20:03:41+08:00", "priority": "🔥 主力练手", "priorityTier": "must", "auctionId": "q1254218674", "url": "https://auctions.yahoo.co.jp/jp/auction/q1254218674", "title": "创立20周年 D50 套件 (含罐式电机/免邮)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 9250, "currentText": "9,250円", "minCapYen": 38000, "maxCapYen": 42000, "capText": "38,000～42,000円", "defaultBidYen": 40000, "defaultStatus": "plan", "role": "开焊 C59 前的第一台 16番 蒸机练兵场", "alerts": []}, {"seq": 5, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第四夜 · 4标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:05:04", "jstTime": "22:05 JST", "isoDeadline": "2026-12-06T21:05:04+08:00", "priority": "✨ 新增推荐", "priorityTier": "new", "auctionId": "p1254336063", "url": "https://auctions.yahoo.co.jp/jp/auction/p1254336063", "title": "精装改灯版 スハニ31 成品 (天赏堂座椅+电容LED+Kadee钩)", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 4100, "currentText": "4,100円", "minCapYen": 8500, "maxCapYen": 10000, "capText": "8,500～10,000円", "defaultBidYen": 10000, "defaultStatus": "plan", "role": "挂天赏堂 79618 跑夜景混列 + 改灯样板车", "alerts": [{"type": "danger", "text": "⚠️ 周日 20:00 前务必提前挂价！（与下一标 f1254223777 截标仅隔 17 秒）"}, {"type": "danger", "text": "📦 转运仓必换硬纸箱！保护精装改灯成品与细节件"}]}, {"seq": 6, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第四夜 · 4标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:05:21", "jstTime": "22:05 JST", "isoDeadline": "2026-12-06T21:05:21+08:00", "priority": "🔥 热身推荐", "priorityTier": "must", "auctionId": "f1254223777", "url": "https://auctions.yahoo.co.jp/jp/auction/f1254223777", "title": "① 九州 ホハ6760", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 7800, "currentText": "7,800円 (0出价)", "minCapYen": 7800, "maxCapYen": 9000, "capText": "7,800～9,000円", "defaultBidYen": 8500, "defaultStatus": "plan", "role": "16番未拆封（九州古典客车 ①）", "alerts": [{"type": "warn", "text": "⚡ 截标撞车提醒：仅比 p1254336063 晚 17 秒截标！"}]}, {"seq": 7, "date": "2026-12-06", "dayShort": "12/06 周日", "dayTitle": "12月6日（周日・收官夜）", "dayTheme": "第四夜 · 4标密集收官（注意 20:00 提前挂价 & 21:05 17秒撞车）", "cstTime": "21:30:12", "jstTime": "22:30 JST", "isoDeadline": "2026-12-06T21:30:12+08:00", "priority": "🔥 热身推荐", "priorityTier": "must", "auctionId": "v1254225477", "url": "https://auctions.yahoo.co.jp/jp/auction/v1254225477", "title": "② 九州 ホロハ5910", "gaugeCode": "16番", "gaugeMm": "16.5mm", "gaugeGroup": "16.5mm", "currentYen": 7800, "currentText": "7,800円 (0出价)", "minCapYen": 7800, "maxCapYen": 9000, "capText": "7,800～9,000円", "defaultBidYen": 8500, "defaultStatus": "plan", "role": "16番未拆封（九州古典客车 ②）", "alerts": []}];
+    const MARKDOWN_EXPORT = "# 珊瑚模型 (Sango) 雅虎日拍竞标作战指南（12月2日—12月6日）\n\n## 一、 预算总览与轨距分布\n- **主力必争盘（共 7 标：🌟核心旗舰×1 + 🔥必拍/主力/热身×5 + ✨新增推荐×1）**\n  - 当前总价合计：`141,749 円`\n  - 建议出价上限区间：**`190,100 ～ 208,000 円`**\n- **轨距构成**：`16番 (16.5mm)` 共 6 标 ｜ `12mm (HO1067)` 共 1 标\n\n---\n\n## 二、 关键操作红线清单（必读）\n1. **【周四 12/03 严苛时效】** `f1254232919`（ホキ4200 套件）中标后须在 **50 小时内确认交易 / 60 小时内付款**。\n2. **【周六 12/05 决战联系】** `m1245442960`（2016版 79618）中标后 **24 小时内必须发出首次联系**。\n3. **【周日 12/06 提前挂价 + 17秒撞车 + 转运换箱】**\n   - `p1254336063`（改灯版 スハニ31）务必在 **周日 20:00 前提前挂价**，且入转运仓后 **必换硬纸箱**！\n   - 注意 `p1254336063`（21:05:04）与 `f1254223777`（21:05:21）截标仅相差 **17 秒**！\n\n---\n\n## 三、 按日截标日程明细（北京时间 / 日本时间）\n\n### 📅 12月2日（周三・明晚）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **19:29:52** (20:29) | 🔥 必拍 | [f1253936928](https://auctions.yahoo.co.jp/jp/auction/f1253936928) 双层顶客车 3辆涂装成品 (スハニ31+スハ32×2) | `16番` 16.5mm | 17,289円 | 27,000～30,000円 | 给 `16番 C59` / `D50` 配齐主力客列编组 |\n\n### 📅 12月3日（周四）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:50:45** (21:50) | 🔥 必拍 | [f1254232919](https://auctions.yahoo.co.jp/jp/auction/f1254232919) ホキ4200 漏斗货车套件 (含台车轮对) | `HO1067` 12mm | 510円 | 6,000～8,000円 | 12mm首焊练手 + 给 `12mm 79618` 挂货车；**⚠️ 60h内付款 / 50h内确认** |\n\n### 📅 12月5日（周六・决战）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:25:33** (21:25) | 🌟 核心旗舰 | [m1245442960](https://auctions.yahoo.co.jp/jp/auction/m1245442960) 2016版 新キューロク `79618` 全套套件 | `16番` 16.5mm | 95,000円 (0出价) | 95,000円起拍卡点 (极限 100,000円) | 珊瑚最高工艺绝唱（做裸铜 `生地仕上げ`）；**⚠️ 24h内必须发首次联系** |\n\n### 📅 12月6日（周日・收官夜）\n| 北京时间 (JST) | 优先级 | 拍品与雅虎直达 | 轨距 | 当前价 | 建议上限 | 核心定位与操作提示 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **20:03:41** (21:03) | 🔥 主力练手 | [q1254218674](https://auctions.yahoo.co.jp/jp/auction/q1254218674) 创立20周年 D50 套件 (含罐式电机/免邮) | `16番` 16.5mm | 9,250円 | 38,000～42,000円 | 开焊 `C59` 前的第一台 16番 蒸机练兵场 |\n| **21:05:04** (22:05) | ✨ 新增推荐 | [p1254336063](https://auctions.yahoo.co.jp/jp/auction/p1254336063) 精装改灯版 スハニ31 成品 (天赏堂座椅+电容LED+Kadee钩) | `16番` 16.5mm | 4,100円 | 8,500～10,000円 | 挂天赏堂 `79618` 跑夜景混列 + 改灯样板车；**⚠️ 周日20:00前提前挂价 + 转运仓必换硬纸箱！** |\n| **21:05:21** (22:05) | 🔥 热身推荐 | ① [f1254223777](https://auctions.yahoo.co.jp/jp/auction/f1254223777) 九州 ホハ6760 | `16番` 16.5mm | 7,800円 (0出价) | 7,800～9,000円 | 16番未拆封（注意与上一标仅隔 17 秒！） |\n| **21:30:12** (22:30) | 🔥 热身推荐 | ② [v1254225477](https://auctions.yahoo.co.jp/jp/auction/v1254225477) 九州 ホロハ5910 | `16番` 16.5mm | 7,800円 (0出价) | 7,800～9,000円 | 16番未拆封 |\n";
     const STORAGE_KEY = "sango_auction_202612_v1";
 
     let state = {
@@ -1617,6 +1612,16 @@
     let toastTimer = null;
 
     function initDefaultState() {
+      const validIds = new Set(ITEMS.map(item => item.auctionId));
+      Object.keys(state.lots || {}).forEach(id => {
+        if (!validIds.has(id)) delete state.lots[id];
+      });
+      if (state.checks && "chk1" in state.checks) {
+        delete state.checks.chk1;
+      }
+      if (!["all", "flagship", "16.5mm", "12mm"].includes(state.filter)) {
+        state.filter = "all";
+      }
       ITEMS.forEach(item => {
         if (!state.lots[item.auctionId]) {
           state.lots[item.auctionId] = {
@@ -1724,8 +1729,7 @@
     }
 
     function matchesFilter(item) {
-      if (state.filter === "core" && !["flagship", "must", "new"].includes(item.priorityTier)) return false;
-      if (state.filter === "optional" && !["optional", "backup"].includes(item.priorityTier)) return false;
+      if (state.filter === "flagship" && item.priorityTier !== "flagship") return false;
       if (state.filter === "16.5mm" && item.gaugeGroup !== "16.5mm") return false;
       if (state.filter === "12mm" && item.gaugeGroup !== "12mm") return false;
       if (state.search.trim()) {
@@ -1862,8 +1866,6 @@
         jumpBar.classList.add("hidden");
       }
 
-      const flagshipWon = state.lots["m1245442960"] && state.lots["m1245442960"].status === "won";
-
       container.innerHTML = groups.map(g => {
         const cardsHtml = g.list.map(item => {
           const lotState = state.lots[item.auctionId];
@@ -1873,11 +1875,6 @@
             `tier-${item.priorityTier}`,
             `status-${lotState.status}`
           ].join(" ");
-
-          let dynamicBanner = "";
-          if (item.auctionId === "w1254223939" && flagshipWon && lotState.status !== "skip") {
-            dynamicBanner = `<div class="alert-box alert-danger">🛑 联动提醒：您已标记拿下周六旗舰 m1245442960，按原计划本标可直接改为「已跳过」！</div>`;
-          }
 
           const alertsHtml = item.alerts.map(a =>
             `<div class="alert-box alert-${a.type}">${a.text}</div>`
@@ -1906,7 +1903,6 @@
                   <button type="button" class="copy-id-btn" data-copy="${item.auctionId}">复制编号</button>
                 </div>
                 <div class="role-text"><strong>核心定位：</strong>${item.role}</div>
-                ${dynamicBanner}
                 ${alertsHtml}
               </div>
 
