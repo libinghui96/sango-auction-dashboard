@@ -1,0 +1,3015 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1b1e24" id="themeColorMeta" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>16番国铁黄铜客车套件 · 雅虎日拍竞标作战看板 &amp; 参拍指南 (12/09–12/12)</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #efeae0;
+      --text: #1c1e22;
+      --text-muted: #5f6570;
+      --border: #dfd8ca;
+      --brass: #9e6d1a;
+      --brass-soft: #fbf4e4;
+      --brass-border: #e3c888;
+      --crimson: #be2e23;
+      --crimson-soft: #fdf0ee;
+      --crimson-border: #efb9b4;
+      --emerald: #0d6e63;
+      --emerald-soft: #eaf7f5;
+      --emerald-border: #a6ddd5;
+      --navy: #1f3b63;
+      --navy-soft: #edf3fb;
+      --navy-border: #bdd2f0;
+      --copper: #7c3f1d;
+      --copper-soft: #faefe8;
+      --amber: #b45309;
+      --amber-soft: #fef6e6;
+      --shadow: 0 2px 10px rgba(24, 27, 32, 0.05);
+      --radius: 12px;
+      --mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121418;
+      --bg-elevated: #1b1f26;
+      --bg-subtle: #242933;
+      --text: #eceef2;
+      --text-muted: #9aa2b1;
+      --border: #2e3542;
+      --brass: #e0ae4f;
+      --brass-soft: rgba(224, 174, 79, 0.13);
+      --brass-border: rgba(224, 174, 79, 0.38);
+      --crimson: #f26d63;
+      --crimson-soft: rgba(242, 109, 99, 0.13);
+      --crimson-border: rgba(242, 109, 99, 0.36);
+      --emerald: #3ecfb9;
+      --emerald-soft: rgba(62, 207, 185, 0.12);
+      --emerald-border: rgba(62, 207, 185, 0.35);
+      --navy: #84b2f6;
+      --navy-soft: rgba(132, 178, 246, 0.13);
+      --navy-border: rgba(132, 178, 246, 0.35);
+      --copper: #eba075;
+      --copper-soft: rgba(235, 160, 117, 0.13);
+      --amber: #f5b349;
+      --amber-soft: rgba(245, 179, 73, 0.13);
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.32);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: calc(72px + env(safe-area-inset-bottom));
+      transition: background 0.2s ease, color 0.2s ease;
+      overflow-x: clip;
+    }
+
+    button, a, select, input, label {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding-left: max(20px, env(safe-area-inset-left));
+      padding-right: max(20px, env(safe-area-inset-right));
+    }
+
+    /* Top Header */
+    .hero {
+      background: linear-gradient(135deg, #1b1e24 0%, #2a241b 100%);
+      color: #f7f4ec;
+      border-bottom: 3px solid #c9963b;
+      padding: calc(22px + env(safe-area-inset-top)) 0 20px;
+    }
+
+    .hero-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hero-title-group {
+      min-width: 0;
+      flex: 1 1 460px;
+    }
+
+    .hero-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .brand-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: #e6be70;
+      background: rgba(230, 190, 112, 0.14);
+      border: 1px solid rgba(230, 190, 112, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .archive-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      color: #cbd2df;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+
+    .archive-link:hover {
+      color: #ffd98e;
+      border-color: rgba(230, 190, 112, 0.5);
+      background: rgba(230, 190, 112, 0.15);
+    }
+
+    .hero h1 {
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .hero-sub {
+      font-size: 13.5px;
+      color: #b9bec9;
+      margin-top: 5px;
+    }
+
+    .clock-panel {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .clock-box {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 8px 14px;
+      text-align: right;
+    }
+
+    .clock-label {
+      font-size: 11px;
+      color: #b8bfcc;
+    }
+
+    .clock-time {
+      font-family: var(--mono);
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #ffd98e;
+      letter-spacing: 0.01em;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .clock-sep {
+      opacity: 0.45;
+      font-weight: 400;
+    }
+
+    .action-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--brass);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-hero {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8f6f0;
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-hero:hover {
+      background: rgba(230, 190, 112, 0.22);
+      border-color: #e6be70;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .kpi-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 17px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+
+    .kpi-card.highlight {
+      border-color: var(--brass-border);
+      background: linear-gradient(180deg, var(--brass-soft) 0%, var(--bg-elevated) 72%);
+    }
+
+    .kpi-title {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kpi-val {
+      font-family: var(--mono);
+      font-size: 20px;
+      font-weight: 700;
+      margin-top: 6px;
+      color: var(--text);
+      line-height: 1.25;
+      word-break: break-word;
+    }
+
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      line-height: 1.45;
+    }
+
+    .rate-input {
+      width: 60px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      padding: 2px 5px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      text-align: center;
+    }
+
+    /* Strategy Preset Cards */
+    .preset-section {
+      margin-top: 18px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .preset-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .preset-head h2 {
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .preset-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .preset-card {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .preset-card.active {
+      border-color: var(--brass);
+      background: var(--brass-soft);
+    }
+
+    .preset-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      width: fit-content;
+      margin-bottom: 5px;
+    }
+
+    .preset-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .preset-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .preset-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .preset-cost {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brass);
+    }
+
+    .preset-btn {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--brass-border);
+      background: var(--bg-elevated);
+      color: var(--brass);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .preset-card.active .preset-btn,
+    .preset-btn:hover {
+      background: var(--brass);
+      color: #ffffff;
+      border-color: var(--brass);
+    }
+
+    /* Redline Checklist */
+    .redline-panel {
+      margin-top: 16px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--crimson);
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .redline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .redline-header-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .redline-header h2 {
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .redline-progress {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid var(--crimson-border);
+      white-space: nowrap;
+    }
+
+    .redline-progress.all-done {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border-color: var(--emerald-border);
+    }
+
+    .redline-toggle-btn {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 4px 10px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .redline-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .redline-panel.collapsed .redline-grid {
+      display: none;
+    }
+
+    .redline-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      cursor: pointer;
+      line-height: 1.5;
+    }
+
+    .redline-item code {
+      font-family: var(--mono);
+      font-size: 12px;
+      background: var(--bg-subtle);
+      padding: 1px 5px;
+      border-radius: 4px;
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .redline-item input[type="checkbox"] {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--brass);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .redline-item.checked span {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    /* Controls Bar */
+    .toolbar {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .pill {
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill:hover {
+      color: var(--text);
+      border-color: var(--brass);
+    }
+
+    .pill.active {
+      background: var(--brass);
+      color: #ffffff;
+      border-color: var(--brass);
+    }
+
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      font-family: var(--sans);
+      font-size: 13px;
+      padding: 7px 30px 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      min-width: 210px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--brass);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 7px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 15px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .view-btn {
+      font-family: var(--sans);
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border: none;
+      background: var(--bg);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .view-btn.active {
+      background: var(--text);
+      color: var(--bg-elevated);
+    }
+
+    /* Quick Day Jump Bar */
+    .day-jump-bar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 12px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+
+    .day-jump-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .day-jump-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .day-jump-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .day-jump-chip:hover {
+      border-color: var(--brass);
+      background: var(--brass-soft);
+      color: var(--brass);
+    }
+
+    .day-jump-chip.flagship-day {
+      border-color: var(--brass-border);
+      background: var(--brass-soft);
+      color: var(--brass);
+    }
+
+    /* Day Sections */
+    .day-section {
+      margin-top: 22px;
+      scroll-margin-top: 14px;
+    }
+
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 8px 4px 10px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 12px;
+      gap: 8px;
+    }
+
+    .day-title {
+      font-size: 17px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .day-theme {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .lot-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .lot-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 158px 1fr 290px;
+      gap: 18px;
+      align-items: start;
+      transition: border-color 0.15s ease, opacity 0.2s ease;
+    }
+
+    .lot-card.tier-top {
+      border: 2px solid var(--brass);
+      background: linear-gradient(90deg, var(--brass-soft) 0%, var(--bg-elevated) 34%);
+    }
+
+    .lot-card.tier-must {
+      border-left: 4px solid var(--crimson);
+    }
+
+    .lot-card.tier-gem {
+      border-left: 4px solid var(--emerald);
+    }
+
+    .lot-card.status-skip {
+      opacity: 0.55;
+    }
+
+    .lot-card.status-won {
+      border-color: var(--emerald);
+    }
+
+    /* Time Column */
+    .time-col {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .seq-tag {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--brass);
+      letter-spacing: 0.02em;
+    }
+
+    .cst-time {
+      font-family: var(--mono);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .jst-time {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .countdown-pill {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      width: fit-content;
+      margin-top: 2px;
+    }
+
+    .countdown-pill.soon {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .countdown-pill.urgent {
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      animation: pulse 1.4s infinite;
+    }
+
+    .countdown-pill.ended {
+      opacity: 0.65;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.62; }
+    }
+
+    /* Content Column */
+    .content-col {
+      min-width: 0;
+    }
+
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 7px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 6px;
+    }
+
+    .badge-top {
+      background: var(--brass);
+      color: #fff;
+    }
+
+    .badge-must {
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid var(--crimson-border);
+    }
+
+    .badge-gem {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid var(--emerald-border);
+    }
+
+    .badge-optional {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge-maker {
+      background: var(--navy-soft);
+      color: var(--navy);
+      border: 1px solid var(--navy-border);
+    }
+
+    .badge-bundle {
+      background: var(--copper-soft);
+      color: var(--copper);
+      font-family: var(--mono);
+    }
+
+    .badge-bonus {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid var(--emerald-border);
+    }
+
+    .lot-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+      line-height: 1.4;
+      word-break: break-word;
+    }
+
+    .link-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+
+    .yahoo-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--brass);
+      background: var(--brass-soft);
+      border: 1px solid var(--brass-border);
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .yahoo-link:hover {
+      filter: brightness(0.96);
+      text-decoration: underline;
+    }
+
+    .copy-id-btn {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .copy-id-btn:hover {
+      color: var(--text);
+      border-color: var(--brass);
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+    }
+
+    .spec-item {
+      line-height: 1.45;
+    }
+
+    .spec-key {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .role-text {
+      font-size: 13px;
+      color: var(--text);
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .alert-box {
+      margin-top: 6px;
+      padding: 7px 11px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .alert-danger {
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid var(--crimson-border);
+    }
+
+    .alert-warn {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid var(--brass-border);
+    }
+
+    .alert-good {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid var(--emerald-border);
+    }
+
+    .alert-info {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    /* Price & Tracker Column */
+    .price-col {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .price-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+
+    .price-label {
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .price-current {
+      font-family: var(--mono);
+      font-weight: 600;
+      color: var(--text);
+      text-align: right;
+    }
+
+    .price-cap {
+      font-family: var(--mono);
+      font-weight: 700;
+      color: var(--crimson);
+      text-align: right;
+    }
+
+    .price-extra {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    .tracker-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 2px 0;
+    }
+
+    .tracker-controls {
+      display: grid;
+      grid-template-columns: 1fr 112px;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .status-select, .bid-input {
+      font-family: var(--sans);
+      font-size: 12.5px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-weight: 600;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .bid-input {
+      font-family: var(--mono);
+      text-align: right;
+    }
+
+    .cny-hint {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: right;
+      font-family: var(--mono);
+      line-height: 1.4;
+    }
+
+    /* Table View */
+    .table-mobile-hint {
+      display: none;
+      margin-top: 14px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--brass-soft);
+      border: 1px solid var(--brass-border);
+      color: var(--brass);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .table-wrap {
+      margin-top: 18px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 1080px;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--text);
+      font-weight: 700;
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 2px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover td {
+      background: rgba(158, 109, 26, 0.04);
+    }
+
+    /* Knowledge & Guide Reference Panels */
+    .guide-section {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      scroll-margin-top: 16px;
+    }
+
+    .guide-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .guide-card h2 {
+      font-size: 16.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .guide-lead {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .guide-two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .mini-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+    }
+
+    .mini-box h3 {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .mini-box ul {
+      padding-left: 18px;
+      font-size: 12.8px;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .consist-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin: 8px 0;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .consist-car {
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--brass-border);
+      background: var(--brass-soft);
+      color: var(--brass);
+    }
+
+    .consist-loco {
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #1c1e22;
+      color: #ffd98e;
+      font-family: var(--mono);
+    }
+
+    [data-theme="dark"] .consist-loco {
+      background: #2e3542;
+    }
+
+    .ref-table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+
+    .ref-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.8px;
+      min-width: 680px;
+    }
+
+    .ref-table th {
+      padding: 9px 11px;
+      font-size: 12.5px;
+    }
+
+    .ref-table td {
+      padding: 9px 11px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Toast & Back-to-Top */
+    .toast {
+      position: fixed;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      right: 24px;
+      background: #1c1e22;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: all 0.2s ease;
+      z-index: 999;
+      max-width: calc(100vw - 32px);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .back-top-btn {
+      position: fixed;
+      right: max(16px, env(safe-area-inset-right));
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--brass-border);
+      background: var(--bg-elevated);
+      color: var(--brass);
+      font-size: 18px;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 900;
+    }
+
+    .back-top-btn.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1020px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .preset-grid {
+        grid-template-columns: 1fr;
+      }
+      .lot-card {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .lot-card.tier-top {
+        background: linear-gradient(180deg, var(--brass-soft) 0%, var(--bg-elevated) 26%);
+      }
+      .time-col {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        padding-bottom: 10px;
+        border-bottom: 1px dashed var(--border);
+      }
+      .countdown-pill {
+        margin-top: 0;
+        white-space: nowrap;
+      }
+      .guide-two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .redline-grid {
+        grid-template-columns: 1fr;
+      }
+      .specs-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .table-mobile-hint {
+        display: block;
+      }
+      .table-wrap {
+        margin-top: 10px;
+      }
+      .search-input,
+      .rate-input,
+      .status-select,
+      .bid-input {
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding-left: max(12px, env(safe-area-inset-left));
+        padding-right: max(12px, env(safe-area-inset-right));
+      }
+      .hero {
+        padding: calc(16px + env(safe-area-inset-top)) 0 16px;
+      }
+      .hero h1 {
+        font-size: 18.5px;
+      }
+      .hero-sub {
+        font-size: 12.5px;
+      }
+      .clock-panel {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 9px;
+      }
+      .clock-box {
+        width: 100%;
+        text-align: left;
+        padding: 9px 12px;
+      }
+      .clock-time {
+        font-size: clamp(13px, 3.6vw, 15.5px);
+        justify-content: space-between;
+      }
+      .clock-sep {
+        display: none;
+      }
+      .action-btns {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 0.9fr;
+        gap: 7px;
+        width: 100%;
+      }
+      .btn-hero {
+        min-height: 40px;
+        padding: 8px 6px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 14px;
+      }
+      .kpi-card {
+        padding: 12px 13px;
+      }
+      .kpi-next {
+        order: 1;
+        grid-column: 1 / -1;
+        border-color: var(--brass-border);
+      }
+      .kpi-budget {
+        order: 2;
+        grid-column: 1 / -1;
+      }
+      .kpi-core {
+        order: 3;
+      }
+      .kpi-won {
+        order: 4;
+      }
+      .filter-pills {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      .filter-pills::-webkit-scrollbar {
+        display: none;
+      }
+      .pill {
+        flex-shrink: 0;
+        white-space: nowrap;
+        min-height: 36px;
+      }
+      .toolbar-right {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .search-wrap, .search-input {
+        width: 100%;
+        min-width: 0;
+      }
+      .search-input {
+        min-height: 42px;
+      }
+      .view-switch {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+      .view-btn {
+        min-height: 40px;
+        padding: 6px 4px;
+      }
+      .link-row {
+        flex-wrap: nowrap;
+      }
+      .yahoo-link {
+        flex: 1;
+        justify-content: center;
+        min-height: 42px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .copy-id-btn {
+        min-height: 42px;
+        padding: 8px 12px;
+      }
+      .status-select, .bid-input {
+        min-height: 42px;
+      }
+      .toast {
+        left: 14px;
+        right: 14px;
+        text-align: center;
+        max-width: none;
+      }
+    }
+
+    .label-short {
+      display: none;
+    }
+
+    @media (max-width: 440px) {
+      .label-full {
+        display: none;
+      }
+      .label-short {
+        display: inline;
+      }
+    }
+
+    @media print {
+      .action-btns, .toolbar, .day-jump-bar, .toast, .back-top-btn, .redline-toggle-btn, .table-mobile-hint, .preset-btn {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+      }
+      .lot-card, .guide-card {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-title-group">
+        <div class="hero-top-row">
+          <span class="brand-tag">🚃 16番 (1/80 · 16.5mm) 国铁旧型客车黄铜套件作战室</span>
+          <a class="archive-link" href="./index.html" title="返回 12/02–12/06 珊瑚蒸机看板">← 12/02–12/06 蒸机旧看板</a>
+        </div>
+        <h1>12月9日—12月12日 雅虎日拍客车竞标看板 &amp; 参拍指南</h1>
+        <p class="hero-sub">全验图无氧化金亮 8 标（ニワモケイ×5 · フジモデル×2 · 珊瑚SANGO×1）｜适配手头 16番 战前型 C59 &amp; 2016版 新9600 (79618)</p>
+      </div>
+      <div class="clock-panel">
+        <div class="clock-box">
+          <div class="clock-label">北京时间 (CST) / 日本时间 (JST)</div>
+          <div class="clock-time" id="liveClock"><span>--:--:-- CST</span><span class="clock-sep">/</span><span>--:--:-- JST</span></div>
+        </div>
+        <div class="action-btns">
+          <button class="btn btn-hero" id="copyMdBtn" title="复制整理好的完整参拍 Markdown 指南">📋 <span class="label-full">复制 Markdown 版</span><span class="label-short">复制MD</span></button>
+          <button class="btn btn-hero" id="themeBtn" title="切换夜间/日间主题">🌓 <span class="label-full">夜间/日间</span><span class="label-short">深浅色</span></button>
+          <button class="btn btn-hero" id="resetBtn" title="恢复默认方案与出价">↺ <span class="label-full">重置状态</span><span class="label-short">重置</span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Summary -->
+    <section class="kpi-grid">
+      <div class="kpi-card kpi-core">
+        <div class="kpi-title">
+          <span>📦 在售全8标概览</span>
+          <span>当前起拍 72,148円</span>
+        </div>
+        <div class="kpi-val" id="bundleSaveVal">同店A最多省 3,920円</div>
+        <div class="kpi-sub">周三 2 标 + 周六 6 标（其中同店A共5标可合并1单980円运费）</div>
+      </div>
+
+      <div class="kpi-card highlight kpi-budget">
+        <div class="kpi-title">
+          <span>🎯 我的参拍预算 (<span id="activeCount">0</span>标)</span>
+          <span id="shippingNote">含日本国内运费</span>
+        </div>
+        <div class="kpi-val" id="plannedYenVal">0円</div>
+        <div class="kpi-sub">
+          <span id="plannedCnyVal">≈ ¥0</span>
+          <span>｜100円=</span>
+          <input type="number" inputmode="decimal" step="0.05" min="1" max="15" value="4.85" id="rateInput" class="rate-input" aria-label="每100日元兑换人民币汇率" />
+          <span>元</span>
+        </div>
+        <div class="kpi-sub" id="onTrackSub" style="margin-top:3px;font-weight:600;color:var(--brass);">含另配台车/床下上轨总估：--</div>
+      </div>
+
+      <div class="kpi-card kpi-won">
+        <div class="kpi-title">
+          <span>🏆 已中标战果</span>
+          <span>本地持久化</span>
+        </div>
+        <div class="kpi-val" id="wonYenVal">0円 (0标)</div>
+        <div class="kpi-sub" id="wonCnyVal">中标后把状态改为「🏆 已中标」即可统计</div>
+      </div>
+
+      <div class="kpi-card kpi-next">
+        <div class="kpi-title">
+          <span>⏳ 距离最近一场截标</span>
+          <span id="nextLotId" style="font-family: var(--mono);">--</span>
+        </div>
+        <div class="kpi-val" id="nextCountdown">--:--:--</div>
+        <div class="kpi-sub" id="nextLotTitle">正在计算截标队列...</div>
+      </div>
+    </section>
+
+    <!-- One-Click Strategy Presets -->
+    <section class="preset-section" aria-label="三套实战出手方案">
+      <div class="preset-head">
+        <h2>🎯 三套实战出手方案（点击一键带入参拍状态与非整数上限）</h2>
+        <span class="preset-hint">切换方案会自动跳过定位重复的二等贵宾车，也可在下方每张卡片单独微调</span>
+      </div>
+      <div class="preset-grid">
+        <div class="preset-card" id="presetCardB">
+          <div>
+            <span class="preset-tag badge-must">🔥 最推荐稳健方案 · 2盒双机车全兼顾</span>
+            <div class="preset-title">方案 B：周三主力三等座 + 周六绝版送床下特二等</div>
+            <div class="preset-desc">
+              周三底价拿 <strong>② フジ オハ35</strong>（第一刀免焊筋条练手，<code>79618</code> 支线与 <code>C59</code> 干线通吃）；周六抢 <strong>⑦ ニワ スロ60</strong>（白送全套床下机器+风挡，仅12人关注！）。
+            </div>
+          </div>
+          <div class="preset-foot">
+            <span class="preset-cost">上限含邮约 23,370円</span>
+            <button type="button" class="preset-btn" data-preset="planB">套用方案 B</button>
+          </div>
+        </div>
+
+        <div class="preset-card" id="presetCardC">
+          <div>
+            <span class="preset-tag badge-top">👑 藏家省邮方案 · C59王牌急行黄金三连</span>
+            <div class="preset-title">方案 C：[同店A] ⑧スハニ35 + ⑦スロ60 + ⑥マシ35</div>
+            <div class="preset-desc">
+              还原 <code>C59</code> 山阳/东海道特急『かもめ/つばめ』机车后方黄金三连！<strong>全一体冲压平妻最好焊 + 全共用日光 TR47 台车 + 周六22分钟内连截合并1单980円运费（立省1,960円）</strong>。
+            </div>
+          </div>
+          <div class="preset-foot">
+            <span class="preset-cost">3盒上限含邮约 35,180円</span>
+            <button type="button" class="preset-btn" data-preset="planC">套用方案 C</button>
+          </div>
+        </div>
+
+        <div class="preset-card" id="presetCardA">
+          <div>
+            <span class="preset-tag badge-gem">🛠️ 单车尝鲜方案 · 只买1盒先练第一刀</span>
+            <div class="preset-title">方案 A：周三晚 1 盒搞定（オハ35 或 珊瑚全套包）</div>
+            <div class="preset-desc">
+              默认主攻 <strong>② フジ オハ35</strong>（公差最小最好焊，上限 <code>9,600円</code>）；若不想另买台车/辐条轮/床下机器，把 <strong>① 珊瑚 スハフ32 全套包</strong> 改为参拍即可一盒齐活。
+            </div>
+          </div>
+          <div class="preset-foot">
+            <span class="preset-cost">单盒上限含邮约 10,590円</span>
+            <button type="button" class="preset-btn" data-preset="planA">套用方案 A</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Critical Operational Redlines -->
+    <section class="redline-panel" id="redlinePanel">
+      <div class="redline-header" id="redlineHeader" role="button" tabindex="0" aria-expanded="true" aria-controls="redlineList">
+        <div class="redline-header-left">
+          <h2>⚠️ 参拍核心铁律与避坑核对表</h2>
+          <span class="redline-progress" id="redlineProgress">0 / 4</span>
+        </div>
+        <button type="button" class="redline-toggle-btn" id="redlineToggleBtn">收起 ▲</button>
+      </div>
+      <div class="redline-grid" id="redlineList">
+        <label class="redline-item">
+          <input type="checkbox" data-check="chk_dup_green" />
+          <span><strong>【严禁买重3台二等贵宾车】</strong> <code>③スロ62</code>、<code>④オロフ33</code>、<code>⑦スロ60</code> 同属二等绿车（1列火车只挂1节）！<strong>三选一直接锁死白送床下+风挡的 <code>⑦スロ60</code></strong>。</span>
+        </label>
+        <label class="redline-item">
+          <input type="checkbox" data-check="chk_3min_clash" />
+          <span><strong>【周六 21:40 仅隔3分钟撞车预警】</strong> <code>⑦スロ60</code> (21:40:35) 与 <code>⑧スハニ35</code> (21:43:36) 仅隔 3 分 01 秒且有自动延长，<strong>务必在周六 21:15 前提前挂好预约上限</strong>！</span>
+        </label>
+        <label class="redline-item">
+          <input type="checkbox" data-check="chk_bundle_ship" />
+          <span><strong>【同店A合并发货省运费】</strong> <code>[同店A] kes********</code> 旗下5盒（<code>④⑤⑥⑦⑧</code>）须等当晚<strong>全部中标结束后再点 <code>まとめて取引</code></strong>，即可合并为1单 <code>980円</code> 运费。</span>
+        </label>
+        <label class="redline-item">
+          <input type="checkbox" data-check="chk_foam_wheel" />
+          <span><strong>【到手清海绵 &amp; 认准PV尖头轴】</strong> ニワ盒底左右有两小块老绿海绵（目前未碰铜件），<strong>开箱第一时间扔掉</strong>；另配辐条轮装日光台车认准 <code>PV尖头轴·日光台車用 φ10.5</code>。</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Toolbar -->
+    <section class="toolbar">
+      <div class="filter-pills" id="filterPills">
+        <button class="pill active" data-filter="all">全部拍品 (8标)</button>
+        <button class="pill" data-filter="recommended">🥇 核心推荐 (6标)</button>
+        <button class="pill" data-filter="sellerA">📦 同店A可合并 (5标)</button>
+        <button class="pill" data-filter="hasUnderfloor">🎁 自带床下/全套 (3标)</button>
+        <button class="pill" data-filter="easy5">🛠️ 五星好焊 (5标)</button>
+        <button class="pill" data-filter="bothLocos">🚂 双机车通吃 (3标)</button>
+      </div>
+      <div class="toolbar-right">
+        <div class="search-wrap">
+          <input type="text" id="searchInput" class="search-input" placeholder="搜索车型/台车/编号，如 TR47、スロ60..." />
+          <button type="button" id="searchClearBtn" class="search-clear" aria-label="清空搜索">×</button>
+        </div>
+        <div class="view-switch">
+          <button class="view-btn active" data-view="cards">📅 按日卡片</button>
+          <button class="view-btn" data-view="table">📊 全景总表</button>
+          <button class="view-btn" data-view="guide">🧭 品牌与配车</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Day Jump Bar -->
+    <nav class="day-jump-bar" id="dayJumpBar" aria-label="按场次与指南快速跳转"></nav>
+
+    <!-- Cards Container -->
+    <div id="cardsContainer"></div>
+
+    <!-- Table Container -->
+    <div id="tableHint" class="table-mobile-hint hidden">👈 左右滑动查看完整对比总表，手机端推荐切换「📅 按日卡片」</div>
+    <div id="tableContainer" class="table-wrap hidden">
+      <table>
+        <thead>
+          <tr>
+            <th>场次 / 北京时间截标</th>
+            <th>实时倒计时</th>
+            <th>优先级与品牌</th>
+            <th>拍品名称与雅虎直达</th>
+            <th>盒内自带 vs 另配台车</th>
+            <th>好焊度 / 机车匹配</th>
+            <th>当前价 / 热度</th>
+            <th>建议非整数上限</th>
+            <th>我的状态与出价</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <!-- Brand Tier, Bogie/Wheel & Consist Reference Guide -->
+    <section class="guide-section" id="guideSection">
+      <div class="guide-card">
+        <h2>🚂 实车考证编组指南：手头两台 16番 主力机车怎么挂最正统？</h2>
+        <p class="guide-lead">避免买回一堆同类型车厢无法成列——按日本国铁蒸汽时代真实编组逻辑搭配：</p>
+        <div class="guide-two-col">
+          <div class="mini-box">
+            <h3>1. 配「珊瑚 16番 战前型 C59」（东海道・山阳特急『かもめ/つばめ』・急行『安芸』）</h3>
+            <div class="consist-flow">
+              <span class="consist-loco">🚂 C59 蒸机</span>
+              <span>➔</span>
+              <span class="consist-car">⑧ スハニ35 (或 ⑤ スニ30)</span>
+              <span>➔</span>
+              <span class="consist-car">⑦ スロ60 特二等</span>
+              <span>➔</span>
+              <span class="consist-car">⑥ マシ35 餐车</span>
+              <span>➔</span>
+              <span class="consist-car">② オハ35 / ① スハフ32</span>
+            </div>
+            <ul>
+              <li><strong>黄金法则</strong>：实车编组中，<strong>餐车 <code>マシ35</code> 永远紧挨着特二等贵宾车 <code>スロ60</code></strong>，方便头等/二等旅客直接去隔壁用餐；机车煤水车正后方第 1 节必挂带行李室的 <code>スハニ35</code> 或行李专车 <code>スニ30</code> 充当缓冲护卫首车。</li>
+              <li><strong>省心福利</strong>：<code>⑧スハニ35</code>、<code>⑦スロ60</code>、<code>⑥マシ35</code> 三台车<strong>100% 共用同款 <code>日光モデル TR47</code> 转向架</strong>，去 IMON 一次买 3 对 <code>TR47</code> 即可全部搞定！</li>
+            </ul>
+          </div>
+
+          <div class="mini-box">
+            <h3>2. 配「珊瑚 2016版 / 天赏堂 9600形 79618」（北海道支线普通客列・客货混编）</h3>
+            <div class="consist-flow">
+              <span class="consist-loco">🚂 79618 (9600形)</span>
+              <span>➔</span>
+              <span class="consist-car">⑤ スニ30 古典行李车</span>
+              <span>＋</span>
+              <span class="consist-car">② オハ35 三等座车</span>
+              <span>＋</span>
+              <span class="consist-car">① スハフ32 三等缓急车</span>
+            </div>
+            <ul>
+              <li><strong>避坑要点</strong>：<code>9600</code> 形支线蒸汽机车在实车历史上<strong>绝不会单独拉餐车（<code>マシ35</code>）或高档特二等绿车（<code>スロ60 / スロ62</code>）</strong>跑支线！</li>
+              <li><strong>最佳拍档</strong>：单挂 1～2 节普通三等客车（<strong><code>② オハ35</code></strong> 或带车长室尾灯的 <strong><code>① スハフ32</code></strong>），或者加一节 17m 级双层顶古典行李车（<strong><code>⑤ スニ30</code></strong>），甚至后面再混挂几节黑色二轴货车，就是最地道的北海道蒸汽支线风情。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <h2>🏆 日本 16番 黄铜旧型客车套件：五大品牌真实水准梯队</h2>
+        <p class="guide-lead">圈内铁律：「蒸机看珊瑚，旧客看フジ（富士）与ニワ（丹羽）」——在客车赛道上，フジモデル 与 ニワモケイ 精度甚至优于珊瑚老模具。</p>
+        <div class="ref-table-wrap">
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>品牌名称</th>
+                <th>客车界梯队</th>
+                <th>精密与细节度</th>
+                <th>新手好焊程度</th>
+                <th>工艺特点与核心评价</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ニワモケイ (丹羽模型)</strong></td>
+                <td><span class="badge badge-top">T1 顶尖豪华</span></td>
+                <td>⭐⭐⭐⭐⭐</td>
+                <td>⭐⭐⭐⭐⭐ <em>(一体冲压款)</em></td>
+                <td>80年代绝版超精密名门：窗上下加强筋(<code>シル・ヘッダー</code>)与行先牌座<strong>车体一体半蚀刻</strong>（绝不焊歪起翘），独创<strong>双层底板（下层蚀刻底架横梁）+ 失蜡小件</strong>，用料压过同期珊瑚客车。</td>
+              </tr>
+              <tr>
+                <td><strong>フジモデル (Fuji Model)</strong></td>
+                <td><span class="badge badge-top">T1 行业标杆</span></td>
+                <td>⭐⭐⭐⭐☆</td>
+                <td>⭐⭐⭐⭐⭐ <em>(公差最小)</em></td>
+                <td>东京北千住<strong>“日本16番旧型客车之王”</strong>：专攻客车数十年，车顶圆弧折弯极准、组合度最稳；Echo Model 等补品厂全以フジ尺寸为基准开发。</td>
+              </tr>
+              <tr>
+                <td><strong>珊瑚模型店 (SANGO)</strong></td>
+                <td><span class="badge badge-gem">T1 古典名门</span></td>
+                <td>⭐⭐⭐⭐☆</td>
+                <td>⭐⭐⭐☆☆ <em>(散件筋条多)</em></td>
+                <td>蒸机霸主配套副线（70–80年代模具）：窗筋条需手工逐根贴焊，但<strong>黄铜板厚实色泽纯正</strong>；<code>トータルキット</code> 全套包直接配齐原厂台车与金属辐条轮最省心。</td>
+              </tr>
+              <tr>
+                <td><strong>谷川製作所 (タニカワ)</strong></td>
+                <td><span class="badge badge-maker">T2 中坚主力</span></td>
+                <td>⭐⭐⭐☆☆</td>
+                <td>⭐⭐⭐⭐☆ <em>(结构朴素)</em></td>
+                <td>扎实耐造的工业标准素体（众多模型店特制完成品基底），板材端正好焊，原袋小配件较简朴，适合低价购入加 Echo 补品细化。</td>
+              </tr>
+              <tr>
+                <td><strong>ピノチオ (Pinocchio)</strong></td>
+                <td><span class="badge badge-optional">T3 昭和古早</span></td>
+                <td>⭐⭐☆☆☆</td>
+                <td>⭐⭐☆☆☆ <em>(需锉修公差)</em></td>
+                <td>六七十年代早期手工模具，端墙与屋顶公差偏大需手工修整，仅适合 3,000～4,000円 低价买来当第一块试焊练习板。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <h2>⚙️ 台车（转向架）与车轮（轮对）选购指南 &amp; 本批 8 标配对清单</h2>
+        <p class="guide-lead">95% 的 16番 黄铜客车出厂均为纯车体套件（車体キット），推荐日本老玩家公认的黄金底盘公式：<strong>「日光モデル 金属台车框 + Models IMON 黑镍辐条轮」</strong>。</p>
+        <div class="guide-two-col">
+          <div class="mini-box">
+            <h3>台车与车轮主流品牌速查</h3>
+            <ul>
+              <li><strong>台车天花板（不计成本）</strong>：<strong>U-TRAINS / モデルワム / IMON 失蜡铸造台车</strong>（<code>6,000～12,000円/对</code>，弹簧与闸瓦全立体镂空）。</li>
+              <li><strong>台车行业标准（90%首选）</strong>：<strong>日光モデル (Nikko Model)</strong> 锌合金压铸台车（<code>约3,000円/对</code>，含普通轮，所有套件底板孔径原生匹配日光 <code>金属床板用センターピン</code>）。</li>
+              <li><strong>车轮公认第一</strong>：<strong>Models IMON 洋白削出＋黒ニッケルメッキ（黑镍电镀）辐条轮</strong>（<code>φ10.5mm</code>，4轴约 <code>2,400円</code>，深邃金属黑泽+纤细镂空辐条）。</li>
+              <li><strong>⚠️ 轴端避坑铁律</strong>：日光/エンドウ现代客车台车一律买 <strong><code>ピボット軸 (PV 尖头轴)</code></strong>（切勿买错平头 <code>プレーン軸 PL</code>！在 IMON 店里认准标有 <strong><code>「日光台車用」</code></strong> 轴长的型号即可直装）。</li>
+            </ul>
+          </div>
+
+          <div class="mini-box">
+            <h3>本批 8 盒套件所需另购底盘件速查</h3>
+            <ul>
+              <li><strong>① 珊瑚 スハフ32</strong>：<strong>无需另买！</strong>盒内已含 <code>TR23</code> 台车 + 4轴金属辐条轮 + 床下机器（仅买车钩，如 <code>KD No.5</code> 或 <code>IMON HO-101/205</code>）。</li>
+              <li><strong>② フジ オハ35 / ④ ニワ オロフ33</strong>：配 <strong><code>日光 TR23</code></strong> 台车 + 中心销 + 客车床下机器（オハ35已含风挡，オロフ33需补风挡）。</li>
+              <li><strong>⑤ ニワ スニ30 (17m两轴车)</strong>：盒内<strong>已含床下机器+风挡</strong>！仅需配 <strong><code>日光 TR11</code></strong> 两轴台车 + 中心销 + 车钩（非三轴 TR73！）。</li>
+              <li><strong>⑦ ニワ スロ60</strong>：盒内<strong>已含床下机器+风挡</strong>！实车 <code>TR40B</code>，通配直接买 <strong><code>日光 TR47</code></strong> 台车 + 中心销 + 车钩。</li>
+              <li><strong>⑥ ニワ マシ35 / ⑧ ニワ スハニ35</strong>：均配 <strong><code>日光 TR47</code></strong> 台车 + 中心销 + 床下机器（スハニ35已含风挡，マシ35需补风挡）。</li>
+              <li><strong>③ フジ スロ62</strong>：配 <strong><code>日光 TR50</code></strong> 台车 + 中心销 + 床下机器（已含风挡与冷气机）。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="back-top-btn" id="backTopBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+
+  <script>
+    const ITEMS = [
+      {
+        seq: 1,
+        code: "①",
+        date: "2026-12-09",
+        dayShort: "12/09 周三",
+        dayTitle: "12月9日（周三）· 第一场（共 2 标）",
+        dayTheme: "万能主力三等车之夜 · 全场唯一正牌珊瑚全套包 & 客车名门フジ未拆封オハ35",
+        cstTime: "19:40:54",
+        jstTime: "20:40 JST",
+        isoDeadline: "2026-12-09T19:40:54+08:00",
+        priority: "⭐ 省心全套包",
+        priorityTier: "gem",
+        maker: "珊瑚模型店 SANGO (T1)",
+        sellerGroup: "mat",
+        sellerLabel: "大阪个人 (到付~1,000円)",
+        shippingYen: 1000,
+        auctionId: "p1240554380",
+        url: "https://auctions.yahoo.co.jp/jp/auction/p1240554380",
+        title: "① SANGO 珊瑚 スハフ32 トータルキット 元箱 未使用",
+        currentYen: 16666,
+        currentText: "16,666円 (0标 / 冷门暗盘)",
+        minCapYen: 16800,
+        maxCapYen: 17800,
+        capText: "16,800～17,800円",
+        defaultBidYen: 16800,
+        defaultStatus: "watch",
+        extraChassisYen: 0,
+        extraChassisText: "+0円 (台车/辐条轮/床下全自带！)",
+        bogieModel: "自带 TR23 + 金属辐条轮",
+        includedParts: "✅ 全套自带：TR23台车 + 4轴金属辐条轮 + 床下机器（仅补车钩）",
+        bodySpec: "双层车顶(Wルーフ) · 3面折妻 · 分体筋条(零海绵金盒)",
+        solderStars: "⭐⭐⭐☆☆ (中等偏细)",
+        easy5: false,
+        hasUnderfloor: true,
+        bothLocos: true,
+        recommended: true,
+        locoMatch: "C59 ✅ / 79618 ✅ (双车通吃)",
+        role: "全日雅唯一在售正牌珊瑚16番未组客车（因标题仅写英文SANGO无人搜到）；扣掉近8,000円原厂台车+辐条轮+床下，车体折算仅8千多日元，免去一切配底盘烦恼。",
+        alerts: [
+          { type: "good", text: "🎁 开盒即齐：自带原厂 TR23 转向架 + 4轴金属辐条轮 + 床下机器，省心度第一！" },
+          { type: "info", text: "📦 快递为ヤマト宅急便送料着払い（日本国内运费到付，大阪发约 940～1,060円）。" }
+        ]
+      },
+      {
+        seq: 2,
+        code: "②",
+        date: "2026-12-09",
+        dayShort: "12/09 周三",
+        dayTitle: "12月9日（周三）· 第一场（共 2 标）",
+        dayTheme: "万能主力三等车之夜 · 全场唯一正牌珊瑚全套包 & 客车名门フジ未拆封オハ35",
+        cstTime: "21:59:51",
+        jstTime: "22:59 JST",
+        isoDeadline: "2026-12-09T21:59:51+08:00",
+        priority: "🔥 万能首焊王",
+        priorityTier: "must",
+        maker: "フジモデル FUJI (T1)",
+        sellerGroup: "pochi",
+        sellerLabel: "大阪名店ぽち (990円)",
+        shippingYen: 990,
+        auctionId: "r1244671960",
+        url: "https://auctions.yahoo.co.jp/jp/auction/r1244671960",
+        title: "② フジモデル オハ35 丸屋根 ノーシルノーヘッダ 窓R枠(角)【A'】未拆",
+        currentYen: 8482,
+        currentText: "8,482円 (0标 / 店检A'级)",
+        minCapYen: 8600,
+        maxCapYen: 9600,
+        capText: "8,600～9,600円",
+        defaultBidYen: 9000,
+        defaultStatus: "plan",
+        extraChassisYen: 5500,
+        extraChassisText: "+约5,500円 (日光TR23+床下)",
+        bogieModel: "另配 日光 TR23",
+        includedParts: "100%热封8袋未拆；含冲压屋顶圆帽 + 黄铜风挡 + 通风器",
+        bodySpec: "一体冲压圆顶车体 · 近代化无窗筋板(免焊长铜条!)",
+        solderStars: "⭐⭐⭐⭐⭐ (极适合第一刀)",
+        easy5: true,
+        hasUnderfloor: false,
+        bothLocos: true,
+        recommended: true,
+        locoMatch: "C59 ✅ / 79618 ✅ (万能百搭主力)",
+        role: "客车第一名厂出品，10/10镜面浅金黄铜；无窗上下加强筋设计直接免去新手最怕焊起翘的长铜条，做完单挂 79618 跑支线或编入 C59 干线列车都100%契合。",
+        alerts: [
+          { type: "good", text: "✨ 0标大型连锁名店货（ホビーランドぽち），临截标前底价 8,482～8,800円 大概率直接拿下！" }
+        ]
+      },
+      {
+        seq: 3,
+        code: "③",
+        date: "2026-12-12",
+        dayShort: "12/12 周六🌟",
+        dayTitle: "12月12日（周六）· 第二场决战夜（共 6 标，同店A占 5 标可合并运费）",
+        dayTheme: "绝版 ニワモケイ 博物馆级藏品专场 · 20:38–21:43 密集截标",
+        cstTime: "20:38:02",
+        jstTime: "21:38 JST",
+        isoDeadline: "2026-12-12T20:38:02+08:00",
+        priority: "⚪ 备选防重",
+        priorityTier: "optional",
+        maker: "フジモデル FUJI (T1)",
+        sellerGroup: "sta",
+        sellerLabel: "京都个人 (810円)",
+        shippingYen: 810,
+        auctionId: "h1253163998",
+        url: "https://auctions.yahoo.co.jp/jp/auction/h1253163998",
+        title: "③ フジモデル スロ62 車体キット 元箱なし (低屋根・切妻)",
+        currentYen: 6000,
+        currentText: "6,000円 (0标 / 内袋未拆)",
+        minCapYen: 6300,
+        maxCapYen: 7300,
+        capText: "6,300～7,300円",
+        defaultBidYen: 6300,
+        defaultStatus: "skip",
+        extraChassisYen: 5500,
+        extraChassisText: "+约5,500円 (日光TR50+床下)",
+        bogieModel: "另配 日光 TR50",
+        includedParts: "7格热封袋未拆(仅缺上盒盖)；含黄铜风挡 + AU12白金属冷气机",
+        bodySpec: "一体冲压低屋根 · 切妻平端面",
+        solderStars: "⭐⭐⭐⭐⭐ (平妻极好焊)",
+        easy5: true,
+        hasUnderfloor: false,
+        bothLocos: false,
+        recommended: false,
+        locoMatch: "C59 ⭕(1960年后后期冷房) / 79618 ❌",
+        role: "单价虽仅 6,000円，但与 ⑦ ニワモケイ スロ60 同属特二等贵宾车（绿车），且不含床下机器、时代偏晚（冷房改造后）。优先抢送床下的 ⑦ スロ60 即可。",
+        alerts: [
+          { type: "warn", text: "⚠️ 车型重复提醒：与 ⑦ スロ60 同为特二等绿车，切勿重复购买多台绿车！" }
+        ]
+      },
+      {
+        seq: 4,
+        code: "④",
+        date: "2026-12-12",
+        dayShort: "12/12 周六🌟",
+        dayTitle: "12月12日（周六）· 第二场决战夜（共 6 标，同店A占 5 标可合并运费）",
+        dayTheme: "绝版 ニワモケイ 博物馆级藏品专场 · 20:38–21:43 密集截标",
+        cstTime: "20:50:41",
+        jstTime: "21:50 JST",
+        isoDeadline: "2026-12-12T20:50:41+08:00",
+        priority: "⚪ 随缘防重",
+        priorityTier: "optional",
+        maker: "ニワモケイ NIWA (T1)",
+        sellerGroup: "kes",
+        sellerLabel: "📦 同店A·东京 (980円可合并)",
+        shippingYen: 980,
+        auctionId: "1255116885",
+        url: "https://auctions.yahoo.co.jp/jp/auction/1255116885",
+        title: "④ ニワモケイ オロフ33 キット (No.61 丸屋根二等緩急車・100%未拆)",
+        currentYen: 9000,
+        currentText: "9,000円 (0标 / 15关注)",
+        minCapYen: 9300,
+        maxCapYen: 9800,
+        capText: "9,300～9,800円",
+        defaultBidYen: 9300,
+        defaultStatus: "skip",
+        extraChassisYen: 6200,
+        extraChassisText: "+约6,200円 (日光TR23+床下+风挡)",
+        bogieModel: "另配 日光 TR23",
+        includedParts: "100%原厂骑马钉未拆；含双层蚀刻底板 + 内部定位肋板 + 9个通风器",
+        bodySpec: "分体平板侧板×2 + 预压折妻圆头冲压顶 · 半蚀刻筋条",
+        solderStars: "⭐⭐⭐⭐☆ (中等偏易)",
+        easy5: false,
+        hasUnderfloor: false,
+        bothLocos: false,
+        recommended: false,
+        locoMatch: "C59 ✅ / 79618 ⭕(干线为主)",
+        role: "オハ35系战前宽窗二等缓急车，品相10/10满分；但起拍价贵1,000円且不含床下机器与风挡，性价比明显不如50分钟后同卖家白送床下+风挡的 ⑦ スロ60。",
+        alerts: [
+          { type: "warn", text: "⚠️ 预算聚焦建议：同样是二等贵宾车，建议跳过本标，把主力子弹留给 21:40 的 ⑦ スロ60！" }
+        ]
+      },
+      {
+        seq: 5,
+        code: "⑤",
+        date: "2026-12-12",
+        dayShort: "12/12 周六🌟",
+        dayTitle: "12月12日（周六）· 第二场决战夜（共 6 标，同店A占 5 标可合并运费）",
+        dayTheme: "绝版 ニワモケイ 博物馆级藏品专场 · 20:38–21:43 密集截标",
+        cstTime: "21:04:20",
+        jstTime: "22:04 JST",
+        isoDeadline: "2026-12-12T21:04:20+08:00",
+        priority: "💎 进阶收藏神物",
+        priorityTier: "gem",
+        maker: "ニワモケイ NIWA (T1)",
+        sellerGroup: "kes",
+        sellerLabel: "📦 同店A·东京 (980円可合并)",
+        shippingYen: 980,
+        auctionId: "r1255145127",
+        url: "https://auctions.yahoo.co.jp/jp/auction/r1255145127",
+        title: "⑤ ニワモケイ スニ30 キット (No.9 17m双层顶行李车·特急『櫻』ホロ付)",
+        currentYen: 8000,
+        currentText: "8,000円 (0标 / 27关注🔥)",
+        minCapYen: 11600,
+        maxCapYen: 13300,
+        capText: "11,600～13,300円",
+        defaultBidYen: 12300,
+        defaultStatus: "watch",
+        extraChassisYen: 3300,
+        extraChassisText: "+约3,300円 (仅补日光TR11台车!)",
+        bogieModel: "另配 日光 TR11 (两轴!)",
+        includedParts: "✅ 自带全套白金属床下机器 + 风挡×2 + 12个通风器 + 失蜡尾梯 + 一体防撞杆窗框",
+        bodySpec: "分体侧板 + 三层双层车顶(下顶/天窗/上顶) + 17m鱼腹底架",
+        solderStars: "⭐⭐⭐☆☆ (进阶第2~3台做)",
+        easy5: false,
+        hasUnderfloor: true,
+        bothLocos: true,
+        recommended: true,
+        locoMatch: "C59 ✅(急行行李首车) / 79618 ✅(支线混编绝配!)",
+        role: "放大图纸确认重大利好：属17m级オハ31系两轴车（配最好买的日光TR11两轴台车，非难跑弯道的三轴TR73！），行李窗防撞横杆已一体蚀刻在窗框上，双机车通吃颜值天花板！",
+        alerts: [
+          { type: "good", text: "🎁 盒内自带全套白金属床下机器 + 贯通风挡×2 + 失蜡尾梯，仅需补一对 TR11 台车！" },
+          { type: "warn", text: "🔥 全场热度最高（27人关注）：建议设 12,300～13,300円 理智上限试水，拍中先收藏，焊熟平妻车后再做它。" }
+        ]
+      },
+      {
+        seq: 6,
+        code: "⑥",
+        date: "2026-12-12",
+        dayShort: "12/12 周六🌟",
+        dayTitle: "12月12日（周六）· 第二场决战夜（共 6 标，同店A占 5 标可合并运费）",
+        dayTheme: "绝版 ニワモケイ 博物馆级藏品专场 · 20:38–21:43 密集截标",
+        cstTime: "21:21:39",
+        jstTime: "22:21 JST",
+        isoDeadline: "2026-12-12T21:21:39+08:00",
+        priority: "⭐ 最易焊编组车",
+        priorityTier: "must",
+        maker: "ニワモケイ NIWA (T1)",
+        sellerGroup: "kes",
+        sellerLabel: "📦 同店A·东京 (980円可合并)",
+        shippingYen: 980,
+        auctionId: "b1255170171",
+        url: "https://auctions.yahoo.co.jp/jp/auction/b1255170171",
+        title: "⑥ ニワモケイ マシ35 キット (No.159 近代化改装餐车・100%未拆)",
+        currentYen: 8000,
+        currentText: "8,000円 (0标 / 17关注)",
+        minCapYen: 9800,
+        maxCapYen: 10800,
+        capText: "9,800～10,800円",
+        defaultBidYen: 10600,
+        defaultStatus: "watch",
+        extraChassisYen: 6000,
+        extraChassisText: "+约6,000円 (日光TR47+床下+风挡)",
+        bogieModel: "另配 日光 TR47",
+        includedParts: "100%原厂骑马钉未拆；含双层底板 + 厨房煤炉烟囱(PCL-56) + 大排风罩 + 冷气罩",
+        bodySpec: "一体冲压圆顶车体 · 切妻平端面 · 无旅客上下车台阶与扶手!",
+        solderStars: "⭐⭐⭐⭐⭐ (全场工序最简!)",
+        easy5: true,
+        hasUnderfloor: false,
+        bothLocos: false,
+        recommended: true,
+        locoMatch: "C59 ✅(特急/急行灵魂餐车) / 79618 ❌",
+        role: "因餐车无旅客上下车门台阶(デッキ)与车端扶手，且侧板圆顶一体冲压+半蚀刻筋条，是全8盒里新手第一刀最不容易翻车的一台；实车永远紧挨 ⑦ スロ60 编挂！",
+        alerts: [
+          { type: "info", text: "🔗 黄金搭档：与 ⑦ スロ60、⑧ スハニ35 共用同款日光 TR47 台车，且合并发货免额外运费！" }
+        ]
+      },
+      {
+        seq: 7,
+        code: "⑦",
+        date: "2026-12-12",
+        dayShort: "12/12 周六🌟",
+        dayTitle: "12月12日（周六）· 第二场决战夜（共 6 标，同店A占 5 标可合并运费）",
+        dayTheme: "绝版 ニワモケイ 博物馆级藏品专场 · 20:38–21:43 密集截标",
+        cstTime: "21:40:35",
+        jstTime: "22:40 JST",
+        isoDeadline: "2026-12-12T21:40:35+08:00",
+        priority: "🥇 全场第一必抢",
+        priorityTier: "top",
+        maker: "ニワモケイ NIWA (T1)",
+        sellerGroup: "kes",
+        sellerLabel: "📦 同店A·东京 (980円可合并)",
+        shippingYen: 980,
+        auctionId: "s1255159236",
+        url: "https://auctions.yahoo.co.jp/jp/auction/s1255159236",
+        title: "⑦ ニワモケイ スロ60 キット (№133 後期型 マド+1 特二等車)",
+        currentYen: 8000,
+        currentText: "8,000円 (1标 / 仅12关注!)",
+        minCapYen: 10800,
+        maxCapYen: 11800,
+        capText: "10,800～11,800円",
+        defaultBidYen: 11800,
+        defaultStatus: "plan",
+        extraChassisYen: 3300,
+        extraChassisText: "+约3,300円 (仅补日光TR47台车!)",
+        bogieModel: "另配 日光 TR47 (代TR40B)",
+        includedParts: "✅ 惊喜白送：原车主额外配齐了全套白金属床下机器 + 风挡×2 + 车顶蘑菇通风罩 + 双层底板！",
+        bodySpec: "一体冲压圆顶车体 · 切妻平端面(单端车门+蘑菇广幅端) · 半蚀刻筋条",
+        solderStars: "⭐⭐⭐⭐⭐ (一体平妻极好焊)",
+        easy5: true,
+        hasUnderfloor: true,
+        bothLocos: false,
+        recommended: true,
+        locoMatch: "C59 ✅(山阳/东海道急行绝配!) / 79618 ❌",
+        role: "放大第6张零件图发现隐藏巨漏：原本另售的全套白金属床下机器与贯通风挡已被原车主配齐塞进盒内（立省近3,000円）！关注人数全场最少（仅12人），配战前型 C59 完美无瑕。",
+        alerts: [
+          { type: "good", text: "🎁 隐藏巨漏确认：盒内直接附带全套白金属床下机器 + 幌×2，扣掉赠品车体仅合五千多日元！" },
+          { type: "danger", text: "⚡ 3分钟连截预警：与下一标 ⑧ スハニ35 (21:43:36) 仅隔 3 分 01 秒！务必在 21:15 前提前设好预约上限！" }
+        ]
+      },
+      {
+        seq: 8,
+        code: "⑧",
+        date: "2026-12-12",
+        dayShort: "12/12 周六🌟",
+        dayTitle: "12月12日（周六）· 第二场决战夜（共 6 标，同店A占 5 标可合并运费）",
+        dayTheme: "绝版 ニワモケイ 博物馆级藏品专场 · 20:38–21:43 密集截标",
+        cstTime: "21:43:36",
+        jstTime: "22:43 JST",
+        isoDeadline: "2026-12-12T21:43:36+08:00",
+        priority: "🥇 C59核心首车",
+        priorityTier: "top",
+        maker: "ニワモケイ NIWA (T1)",
+        sellerGroup: "kes",
+        sellerLabel: "📦 同店A·东京 (980円可合并)",
+        shippingYen: 980,
+        auctionId: "1255136427",
+        url: "https://auctions.yahoo.co.jp/jp/auction/1255136427",
+        title: "⑧ ニワモケイ スハニ35 キット (No.154 三等+行李合造车・切妻)",
+        currentYen: 8000,
+        currentText: "8,000円 (1标 / 13关注)",
+        minCapYen: 10300,
+        maxCapYen: 11600,
+        capText: "10,300～11,600円",
+        defaultBidYen: 11600,
+        defaultStatus: "watch",
+        extraChassisYen: 5500,
+        extraChassisText: "+约5,500円 (日光TR47+床下)",
+        bogieModel: "另配 日光 TR47",
+        includedParts: "含双层蚀刻底板 + 贯通风挡(幌) + 白金属通风器 + 失蜡铸造小件",
+        bodySpec: "一体冲压圆顶车体 · 切妻平端面 · 半蚀刻筋条+行李双开门",
+        solderStars: "⭐⭐⭐⭐⭐ (一体平妻极好焊)",
+        easy5: true,
+        hasUnderfloor: false,
+        bothLocos: false,
+        recommended: true,
+        locoMatch: "C59 ✅(『つばめ/かもめ』标准首车!) / 79618 ⭕",
+        role: "スハ43/44系最具代表性的三等座+行李室合造缓急车，正是战前型 C59 牵引山阳/东海道王牌特急与急行紧接煤水车后的灵魂第1节首车！与 ⑦ スロ60 合并免额外运费。",
+        alerts: [
+          { type: "danger", text: "⚡ 3分钟连截预警：仅比 ⑦ スロ60 晚 3 分 01 秒截标（若 ⑦ 触发5分钟延时将同时决战），请提前挂好预约标！" }
+        ]
+      }
+    ];
+
+    const PRESETS = {
+      planB: {
+        name: "方案 B（双车稳健兼顾：②オハ35 + ⑦スロ60）",
+        lots: {
+          "p1240554380": { status: "skip", bidYen: 16800 },
+          "r1244671960": { status: "plan", bidYen: 9600 },
+          "h1253163998": { status: "skip", bidYen: 6300 },
+          "1255116885":  { status: "skip", bidYen: 9300 },
+          "r1255145127": { status: "watch", bidYen: 12300 },
+          "b1255170171": { status: "watch", bidYen: 10600 },
+          "s1255159236": { status: "plan", bidYen: 11800 },
+          "1255136427":  { status: "watch", bidYen: 11600 }
+        }
+      },
+      planC: {
+        name: "方案 C（C59王牌急行同店黄金三连：⑥マシ35 + ⑦スロ60 + ⑧スハニ35）",
+        lots: {
+          "p1240554380": { status: "skip", bidYen: 16800 },
+          "r1244671960": { status: "watch", bidYen: 9000 },
+          "h1253163998": { status: "skip", bidYen: 6300 },
+          "1255116885":  { status: "skip", bidYen: 9300 },
+          "r1255145127": { status: "watch", bidYen: 12300 },
+          "b1255170171": { status: "plan", bidYen: 10800 },
+          "s1255159236": { status: "plan", bidYen: 11800 },
+          "1255136427":  { status: "plan", bidYen: 11600 }
+        }
+      },
+      planA: {
+        name: "方案 A（单车尝鲜首焊：周三 ② フジモデル オハ35）",
+        lots: {
+          "p1240554380": { status: "watch", bidYen: 16800 },
+          "r1244671960": { status: "plan", bidYen: 9600 },
+          "h1253163998": { status: "skip", bidYen: 6300 },
+          "1255116885":  { status: "skip", bidYen: 9300 },
+          "r1255145127": { status: "skip", bidYen: 12300 },
+          "b1255170171": { status: "skip", bidYen: 10600 },
+          "s1255159236": { status: "watch", bidYen: 11800 },
+          "1255136427":  { status: "skip", bidYen: 11600 }
+        }
+      }
+    };
+
+    const MARKDOWN_EXPORT = `# 16番 (1/80) 国铁黄铜客车套件 · 雅虎日拍参拍作战总表与指南 (12/09–12/12)
+
+## 一、 8 盒确认拍品作战总表（按北京时间截标排序）
+
+| 场次与截标 (北京时间) | 拍品与雅虎直达 | 品牌 / 卖家运费 | 当前价 (热度) | 盒内自带核心件 vs 需另配项 | 好焊度 / 机车匹配 | 建议挂单上限 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **① 12/09 周三 19:40:54** | [p1240554380](https://auctions.yahoo.co.jp/jp/auction/p1240554380) SANGO スハフ32 トータルキット | 珊瑚 T1 / 到付~1,000円 | 16,666円 (0标) | **✅ 全套自带 (TR23+金属辐条轮+床下)**；仅补车钩 | ⭐⭐⭐ / C59✅ 79618✅ | **16,800～17,800円** |
+| **② 12/09 周三 21:59:51** | [r1244671960](https://auctions.yahoo.co.jp/jp/auction/r1244671960) フジ オハ35 丸屋根 ノーシル【A'】 | フジ T1 / 990円 | 8,482円 (0标) | 100%未拆(含屋顶帽+风挡+通风器)；另配 **日光TR23**+床下 | ⭐⭐⭐⭐⭐ / C59✅ 79618✅ | **8,600～9,600円** |
+| **③ 12/12 周六 20:38:02** | [h1253163998](https://auctions.yahoo.co.jp/jp/auction/h1253163998) フジ スロ62 切妻 (无上盖) | フジ T1 / 810円 | 6,000円 (0标) | 内袋未拆(含风挡+AU12冷气机)；另配 **日光TR50**+床下 | ⭐⭐⭐⭐⭐ / 与⑦重叠跳过 | **6,300～7,300円** |
+| **④ 12/12 周六 20:50:41** | [1255116885](https://auctions.yahoo.co.jp/jp/auction/1255116885) ニワ オロフ33 (No.61 未拆) | ニワ T1 / [同店A] 980円 | 9,000円 (0标/15关注) | 100%未拆(双层底板+通风器)；另配 **日光TR23**+床下+风挡 | ⭐⭐⭐⭐ / 与⑦重叠随缘 | **9,300～9,800円** |
+| **⑤ 12/12 周六 21:04:20** | [r1255145127](https://auctions.yahoo.co.jp/jp/auction/r1255145127) ニワ スニ30 (No.9 双层顶行李车) | ニワ T1 / [同店A] 980円 | 8,000円 (0标/27关注) | **✅ 自带全套床下+风挡×2+失蜡梯**；另配 **日光TR11(两轴)** | ⭐⭐⭐ / C59✅ 79618✅ | **11,600～13,300円** |
+| **⑥ 12/12 周六 21:21:39** | [b1255170171](https://auctions.yahoo.co.jp/jp/auction/b1255170171) ニワ マシ35 (No.159 近代化餐车) | ニワ T1 / [同店A] 980円 | 8,000円 (0标/17关注) | 100%未拆(烟囱+排风罩)；另配 **日光TR47**+床下+风挡 | ⭐⭐⭐⭐⭐ / C59✅ 79618❌ | **9,800～10,800円** |
+| **⑦ 12/12 周六 21:40:35** | [s1255159236](https://auctions.yahoo.co.jp/jp/auction/s1255159236) ニワ スロ60 (№133 後期型) | ニワ T1 / [同店A] 980円 | 8,000円 (1标/12关注) | **✅ 惊喜白送全套床下+风挡×2**；另配 **日光TR47** | ⭐⭐⭐⭐⭐ / C59✅全场第一 | **10,800～11,800円** |
+| **⑧ 12/12 周六 21:43:36** | [1255136427](https://auctions.yahoo.co.jp/jp/auction/1255136427) ニワ スハニ35 (No.154 合造首车) | ニワ T1 / [同店A] 980円 | 8,000円 (1标/13关注) | 含双层底板+风挡+通风器+失蜡件；另配 **日光TR47**+床下 | ⭐⭐⭐⭐⭐ / C59✅核心首车 | **10,300～11,600円** |
+
+## 二、 核心铁律与推荐套餐
+1. **严禁买重3台二等贵宾车**：③スロ62、④オロフ33、⑦スロ60 同属绿车，三选一直接锁死 **⑦ ニワモケイ スロ60（白送床下+风挡，仅12人关注）**。
+2. **周六 21:40 3分钟撞车预警**：⑦スロ60 (21:40:35) 与 ⑧スハニ35 (21:43:36) 仅隔 3 分 01 秒，务必在 21:15 前设好非整数预约上限！
+3. **同店A合并发货**：④⑤⑥⑦⑧ 均属东京卖家 \`kes********\`，当晚全部结标后再点 \`まとめて取引\`，只收 1 次 980円 运费。
+4. **推荐黄金组合**：
+   - **方案B（双车稳健）**：周三拍 **② フジ オハ35** + 周六拍 **⑦ ニワ スロ60**。
+   - **方案C（C59王牌急行三连）**：周六同店拍 **⑧ スハニ35 + ⑦ スロ60 + ⑥ マシ35**（全一体平妻最好焊 + 全共用 \`日光 TR47\` 台车 + 省 1,960円 运费）。
+`;
+
+    const STORAGE_KEY = "jnr_coach_auction_202612_v1";
+
+    let state = {
+      theme: "light",
+      rate: 4.85,
+      filter: "all",
+      view: "cards",
+      search: "",
+      activePreset: "planB",
+      redlineCollapsed: false,
+      checks: {},
+      lots: {}
+    };
+
+    let toastTimer = null;
+
+    function initDefaultState() {
+      const validIds = new Set(ITEMS.map(it => it.auctionId));
+      Object.keys(state.lots || {}).forEach(id => {
+        if (!validIds.has(id)) delete state.lots[id];
+      });
+      if (!["all", "recommended", "sellerA", "hasUnderfloor", "easy5", "bothLocos"].includes(state.filter)) {
+        state.filter = "all";
+      }
+      if (!["cards", "table", "guide"].includes(state.view)) {
+        state.view = "cards";
+      }
+      ITEMS.forEach(it => {
+        if (!state.lots[it.auctionId]) {
+          const p = PRESETS.planB.lots[it.auctionId];
+          state.lots[it.auctionId] = {
+            status: p ? p.status : it.defaultStatus,
+            bidYen: p ? p.bidYen : it.defaultBidYen
+          };
+        }
+      });
+    }
+
+    function applyTheme(theme) {
+      const t = theme === "dark" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+      const meta = document.getElementById("themeColorMeta");
+      if (meta) {
+        meta.setAttribute("content", t === "dark" ? "#121418" : "#1b1e24");
+      }
+    }
+
+    function syncToolbarUI() {
+      document.querySelectorAll(".pill").forEach(p => {
+        p.classList.toggle("active", p.getAttribute("data-filter") === state.filter);
+      });
+      document.querySelectorAll(".view-btn").forEach(b => {
+        b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+      });
+      document.getElementById("presetCardA").classList.toggle("active", state.activePreset === "planA");
+      document.getElementById("presetCardB").classList.toggle("active", state.activePreset === "planB");
+      document.getElementById("presetCardC").classList.toggle("active", state.activePreset === "planC");
+
+      const searchEl = document.getElementById("searchInput");
+      if (searchEl && searchEl.value !== state.search) {
+        searchEl.value = state.search || "";
+      }
+      document.getElementById("searchClearBtn").classList.toggle("visible", !!(state.search && state.search.length));
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = Object.assign(state, parsed);
+        }
+      } catch (e) {}
+      initDefaultState();
+      applyTheme(state.theme || "light");
+      document.getElementById("rateInput").value = state.rate || 4.85;
+      syncToolbarUI();
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2400);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast(successMsg))
+          .catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "-9999px";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(ok ? successMsg : "复制失败，请手动复制");
+      } catch (e) {
+        showToast("复制失败，请手动复制");
+      }
+    }
+
+    function fmtYen(n) {
+      return Number(n || 0).toLocaleString("ja-JP") + "円";
+    }
+
+    function fmtCny(yen) {
+      const cny = Math.round((Number(yen || 0) / 100) * (Number(state.rate) || 4.85));
+      return "¥" + cny.toLocaleString("zh-CN");
+    }
+
+    function getPriorityBadgeClass(tier) {
+      if (tier === "top") return "badge-top";
+      if (tier === "must") return "badge-must";
+      if (tier === "gem") return "badge-gem";
+      return "badge-optional";
+    }
+
+    function matchesFilter(item) {
+      if (state.filter === "recommended" && !item.recommended) return false;
+      if (state.filter === "sellerA" && item.sellerGroup !== "kes") return false;
+      if (state.filter === "hasUnderfloor" && !item.hasUnderfloor) return false;
+      if (state.filter === "easy5" && !item.easy5) return false;
+      if (state.filter === "bothLocos" && !item.bothLocos) return false;
+      if (state.search.trim()) {
+        const q = state.search.trim().toLowerCase();
+        const hay = [
+          item.auctionId, item.title, item.maker, item.bogieModel,
+          item.includedParts, item.bodySpec, item.role, item.locoMatch, item.priority
+        ].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }
+
+    function calcShippingAndTotals() {
+      let bidSum = 0;
+      let shipSum = 0;
+      let chassisSum = 0;
+      let activeCount = 0;
+      let kesActiveCount = 0;
+      let wonBidSum = 0;
+      let wonCount = 0;
+
+      ITEMS.forEach(it => {
+        const ls = state.lots[it.auctionId];
+        const yen = Number(ls.bidYen) || 0;
+        if (["plan", "bid", "won"].includes(ls.status)) {
+          bidSum += yen;
+          chassisSum += it.extraChassisYen;
+          activeCount += 1;
+          if (it.sellerGroup === "kes") {
+            kesActiveCount += 1;
+          } else {
+            shipSum += it.shippingYen;
+          }
+        }
+        if (ls.status === "won") {
+          wonBidSum += yen;
+          wonCount += 1;
+        }
+      });
+
+      if (kesActiveCount > 0) {
+        shipSum += 980; // Combined 1 box shipping for kes********
+      }
+      const savedShipYen = kesActiveCount > 1 ? (kesActiveCount - 1) * 980 : 0;
+
+      return {
+        bidSum,
+        shipSum,
+        landedJapanYen: bidSum + shipSum,
+        onTrackTotalYen: bidSum + shipSum + chassisSum,
+        chassisSum,
+        activeCount,
+        kesActiveCount,
+        savedShipYen,
+        wonBidSum,
+        wonCount
+      };
+    }
+
+    function renderSummary() {
+      const t = calcShippingAndTotals();
+      document.getElementById("activeCount").textContent = t.activeCount;
+      document.getElementById("plannedYenVal").textContent = fmtYen(t.landedJapanYen);
+      document.getElementById("plannedCnyVal").textContent = "≈ " + fmtCny(t.landedJapanYen);
+      document.getElementById("shippingNote").textContent = t.savedShipYen > 0
+        ? `含邮 ${fmtYen(t.shipSum)} (已省${fmtYen(t.savedShipYen)})`
+        : `含日本运费 ${fmtYen(t.shipSum)}`;
+
+      document.getElementById("onTrackSub").textContent = t.activeCount > 0
+        ? `配齐台车/床下上轨总估：${fmtYen(t.onTrackTotalYen)} (${fmtCny(t.onTrackTotalYen)})`
+        : "勾选计划参拍项后自动估算上轨总成本";
+
+      document.getElementById("bundleSaveVal").textContent = t.kesActiveCount > 1
+        ? `当前同店${t.kesActiveCount}盒省 ${fmtYen(t.savedShipYen)}`
+        : "同店A多拍每盒省 980円";
+
+      document.getElementById("wonYenVal").textContent = `${fmtYen(t.wonBidSum)} (${t.wonCount}标)`;
+      document.getElementById("wonCnyVal").textContent = t.wonCount > 0
+        ? `折合 ${fmtCny(t.wonBidSum)} · 记得开箱扔掉老海绵块`
+        : "中标后把状态改为「🏆 已中标」即可统计";
+    }
+
+    function renderRedlines() {
+      const panel = document.getElementById("redlinePanel");
+      const header = document.getElementById("redlineHeader");
+      const toggleBtn = document.getElementById("redlineToggleBtn");
+      const checkboxes = document.querySelectorAll("#redlineList input[type='checkbox']");
+      let checkedCount = 0;
+
+      checkboxes.forEach(chk => {
+        const key = chk.getAttribute("data-check");
+        chk.checked = !!state.checks[key];
+        if (chk.checked) checkedCount += 1;
+        chk.closest(".redline-item").classList.toggle("checked", chk.checked);
+      });
+
+      const prog = document.getElementById("redlineProgress");
+      prog.textContent = `${checkedCount} / ${checkboxes.length}`;
+      prog.classList.toggle("all-done", checkedCount === checkboxes.length);
+
+      const collapsed = !!state.redlineCollapsed;
+      panel.classList.toggle("collapsed", collapsed);
+      header.setAttribute("aria-expanded", String(!collapsed));
+      toggleBtn.textContent = collapsed ? "展开 ▼" : "收起 ▲";
+    }
+
+    function statusOptionsHtml(selected) {
+      const opts = [
+        ["plan", "🎯 计划参拍"],
+        ["bid", "⏳ 已挂价"],
+        ["won", "🏆 已中标"],
+        ["watch", "👀 观望待定"],
+        ["skip", "⏭️ 已跳过"]
+      ];
+      return opts.map(([val, label]) =>
+        `<option value="${val}" ${selected === val ? "selected" : ""}>${label}</option>`
+      ).join("");
+    }
+
+    function renderCards() {
+      const container = document.getElementById("cardsContainer");
+      const jumpBar = document.getElementById("dayJumpBar");
+      const guideSec = document.getElementById("guideSection");
+
+      const showCards = state.view === "cards";
+      container.classList.toggle("hidden", !showCards);
+      guideSec.classList.toggle("hidden", state.view === "table");
+
+      if (!showCards) {
+        jumpBar.classList.add("hidden");
+        return;
+      }
+
+      const filtered = ITEMS.filter(matchesFilter);
+      if (filtered.length === 0) {
+        jumpBar.classList.add("hidden");
+        container.innerHTML = `<div class="kpi-card" style="margin-top:16px;text-align:center;color:var(--text-muted);">未找到匹配的拍品，请调整上方筛选标签或搜索词。</div>`;
+        return;
+      }
+
+      const groups = [];
+      filtered.forEach(item => {
+        let g = groups.find(x => x.date === item.date);
+        if (!g) {
+          g = {
+            date: item.date,
+            dayShort: item.dayShort,
+            dayTitle: item.dayTitle,
+            dayTheme: item.dayTheme,
+            isMainNight: item.date === "2026-12-12",
+            list: []
+          };
+          groups.push(g);
+        }
+        g.list.push(item);
+      });
+
+      jumpBar.classList.remove("hidden");
+      jumpBar.innerHTML = `<span class="day-jump-label">快跳：</span>` +
+        groups.map(g =>
+          `<a class="day-jump-chip ${g.isMainNight ? "flagship-day" : ""}" href="#day-${g.date}">${g.dayShort} (${g.list.length}标)</a>`
+        ).join("") +
+        `<a class="day-jump-chip" href="#guideSection">🧭 编组/品牌/台车指南 ↓</a>`;
+
+      container.innerHTML = groups.map(g => {
+        const cardsHtml = g.list.map(item => {
+          const lotState = state.lots[item.auctionId];
+          const cardClasses = [
+            "lot-card",
+            `tier-${item.priorityTier}`,
+            `status-${lotState.status}`
+          ].join(" ");
+
+          const bundleBadge = item.sellerGroup === "kes"
+            ? `<span class="badge badge-bundle">📦 同店A·可合并980円</span>`
+            : `<span class="badge badge-optional">${item.sellerLabel}</span>`;
+
+          const bonusBadge = item.hasUnderfloor
+            ? `<span class="badge badge-bonus">🎁 含床下/省底盘钱</span>`
+            : "";
+
+          const alertsHtml = item.alerts.map(a =>
+            `<div class="alert-box alert-${a.type}">${a.text}</div>`
+          ).join("");
+
+          const onTrackEst = (Number(lotState.bidYen) || 0) + item.extraChassisYen;
+
+          return `
+            <article class="${cardClasses}" data-id="${item.auctionId}">
+              <div class="time-col">
+                <div>
+                  <div class="seq-tag">LOT ${item.code} · ${item.dayShort.replace("🌟", "")}</div>
+                  <div class="cst-time">${item.cstTime}</div>
+                  <div class="jst-time">北京时间 (${item.jstTime})</div>
+                </div>
+                <div class="countdown-pill" data-cd="${item.isoDeadline}">计算中...</div>
+              </div>
+
+              <div class="content-col">
+                <div class="badges-row">
+                  <span class="badge ${getPriorityBadgeClass(item.priorityTier)}">${item.priority}</span>
+                  <span class="badge badge-maker">${item.maker}</span>
+                  ${bundleBadge}
+                  ${bonusBadge}
+                </div>
+                <div class="lot-title">${item.title}</div>
+                <div class="link-row">
+                  <a class="yahoo-link" href="${item.url}" target="_blank" rel="noopener noreferrer">
+                    🔗 雅虎直达 ${item.auctionId} ↗
+                  </a>
+                  <button type="button" class="copy-id-btn" data-copy="${item.auctionId}">复制编号</button>
+                </div>
+
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-key">车体结构：</span>${item.bodySpec}</div>
+                  <div class="spec-item"><span class="spec-key">新手好焊度：</span><strong>${item.solderStars}</strong></div>
+                  <div class="spec-item"><span class="spec-key">盒内自带：</span>${item.includedParts}</div>
+                  <div class="spec-item"><span class="spec-key">机车匹配：</span><strong>${item.locoMatch}</strong></div>
+                </div>
+
+                <div class="role-text"><strong>参拍点评：</strong>${item.role}</div>
+                ${alertsHtml}
+              </div>
+
+              <div class="price-col">
+                <div class="price-line">
+                  <span class="price-label">当前价/热度</span>
+                  <span class="price-current">${item.currentText}</span>
+                </div>
+                <div class="price-line">
+                  <span class="price-label">建议挂单上限</span>
+                  <span class="price-cap">${item.capText}</span>
+                </div>
+                <div class="price-line">
+                  <span class="price-label">另配底盘预估</span>
+                  <span class="price-extra">${item.extraChassisText}</span>
+                </div>
+                <div class="tracker-divider"></div>
+                <div class="tracker-controls">
+                  <select class="status-select" data-status-id="${item.auctionId}" aria-label="${item.title} 参拍状态">
+                    ${statusOptionsHtml(lotState.status)}
+                  </select>
+                  <input type="number" inputmode="numeric" step="100" min="0" class="bid-input" data-bid-id="${item.auctionId}" value="${lotState.bidYen}" title="拟挂最高出价(日元)" aria-label="${item.title} 拟出价日元" />
+                </div>
+                <div class="cny-hint" data-cny-hint="${item.auctionId}">
+                  拍价约 ${fmtCny(lotState.bidYen)}｜配齐上轨约 ${fmtYen(onTrackEst)}
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        return `
+          <section class="day-section" id="day-${g.date}">
+            <div class="day-header">
+              <div class="day-title">📅 ${g.dayTitle}</div>
+              <div class="day-theme">${g.dayTheme}</div>
+            </div>
+            <div class="lot-list">${cardsHtml}</div>
+          </section>
+        `;
+      }).join("");
+    }
+
+    function renderTable() {
+      const wrap = document.getElementById("tableContainer");
+      const hint = document.getElementById("tableHint");
+      const isTable = state.view === "table";
+      wrap.classList.toggle("hidden", !isTable);
+      hint.classList.toggle("hidden", !isTable);
+      if (!isTable) return;
+
+      const filtered = ITEMS.filter(matchesFilter);
+      const tbody = document.getElementById("tableBody");
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="9" style="text-align:center;color:var(--text-muted);padding:24px;">未找到匹配的拍品，请调整筛选条件。</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(item => {
+        const lotState = state.lots[item.auctionId];
+        const onTrackEst = (Number(lotState.bidYen) || 0) + item.extraChassisYen;
+        return `
+          <tr class="status-${lotState.status}">
+            <td style="white-space:nowrap;">
+              <div style="font-weight:700;">${item.dayShort}</div>
+              <div style="font-family:var(--mono);font-size:14.5px;font-weight:700;">${item.cstTime} <span style="font-size:11.5px;color:var(--text-muted);font-weight:400;">(${item.jstTime})</span></div>
+              <div style="font-size:11.5px;color:var(--copper);margin-top:2px;">${item.sellerLabel}</div>
+            </td>
+            <td style="white-space:nowrap;">
+              <span class="countdown-pill" data-cd="${item.isoDeadline}">--</span>
+            </td>
+            <td style="white-space:nowrap;">
+              <div><span class="badge ${getPriorityBadgeClass(item.priorityTier)}">${item.priority}</span></div>
+              <div style="margin-top:5px;"><span class="badge badge-maker">${item.maker}</span></div>
+            </td>
+            <td style="min-width:220px;">
+              <div style="font-weight:700;margin-bottom:5px;">${item.title}</div>
+              <a class="yahoo-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.auctionId} ↗</a>
+              <button type="button" class="copy-id-btn" data-copy="${item.auctionId}" style="margin-left:4px;">复制</button>
+            </td>
+            <td style="min-width:210px;">
+              <div style="font-size:12.5px;">${item.includedParts}</div>
+              <div style="font-size:12px;color:var(--brass);font-weight:700;margin-top:4px;">台车：${item.bogieModel} (${item.extraChassisText})</div>
+            </td>
+            <td style="white-space:nowrap;">
+              <div style="font-weight:700;font-size:12.5px;">${item.solderStars}</div>
+              <div style="font-size:12px;color:var(--text-muted);margin-top:3px;">${item.locoMatch}</div>
+            </td>
+            <td style="font-family:var(--mono);white-space:nowrap;">${item.currentText}</td>
+            <td style="font-family:var(--mono);font-weight:700;color:var(--crimson);white-space:nowrap;">${item.capText}</td>
+            <td style="min-width:215px;">
+              <div style="display:flex;gap:6px;margin-bottom:4px;">
+                <select class="status-select" data-status-id="${item.auctionId}" style="flex:1;">
+                  ${statusOptionsHtml(lotState.status)}
+                </select>
+                <input type="number" inputmode="numeric" step="100" min="0" class="bid-input" data-bid-id="${item.auctionId}" value="${lotState.bidYen}" style="width:94px;" />
+              </div>
+              <div class="cny-hint" data-cny-hint="${item.auctionId}">${fmtCny(lotState.bidYen)}｜上轨约${fmtYen(onTrackEst)}</div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function renderAll() {
+      syncToolbarUI();
+      renderRedlines();
+      renderSummary();
+      renderCards();
+      renderTable();
+      updateCountdowns();
+    }
+
+    function formatDiff(ms) {
+      if (ms <= 0) return { text: "已截标", cls: "ended" };
+      const totalSec = Math.floor(ms / 1000);
+      const d = Math.floor(totalSec / 86400);
+      const h = Math.floor((totalSec % 86400) / 3600);
+      const m = Math.floor((totalSec % 3600) / 60);
+      const s = totalSec % 60;
+      const hh = String(h).padStart(2, "0");
+      const mm = String(m).padStart(2, "0");
+      const ss = String(s).padStart(2, "0");
+      const text = d > 0 ? `剩 ${d}天 ${hh}:${mm}:${ss}` : `剩 ${hh}:${mm}:${ss}`;
+      let cls = "";
+      if (ms < 3600 * 1000) cls = "urgent";
+      else if (ms < 6 * 3600 * 1000) cls = "soon";
+      return { text, cls };
+    }
+
+    function updateCountdowns() {
+      const now = new Date();
+      const cstStr = new Intl.DateTimeFormat("zh-CN", {
+        timeZone: "Asia/Shanghai",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+      }).format(now);
+      const jstStr = new Intl.DateTimeFormat("ja-JP", {
+        timeZone: "Asia/Tokyo",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+      }).format(now);
+
+      document.getElementById("liveClock").innerHTML =
+        `<span>${cstStr} CST</span><span class="clock-sep">/</span><span>${jstStr} JST</span>`;
+
+      document.querySelectorAll("[data-cd]").forEach(el => {
+        const target = new Date(el.getAttribute("data-cd")).getTime();
+        const res = formatDiff(target - now.getTime());
+        el.textContent = res.text;
+        el.className = "countdown-pill" + (res.cls ? " " + res.cls : "");
+      });
+
+      const upcoming = ITEMS
+        .filter(it => state.lots[it.auctionId].status !== "skip" && new Date(it.isoDeadline).getTime() > now.getTime())
+        .sort((a, b) => new Date(a.isoDeadline) - new Date(b.isoDeadline));
+
+      if (upcoming.length > 0) {
+        const next = upcoming[0];
+        const diff = formatDiff(new Date(next.isoDeadline).getTime() - now.getTime());
+        document.getElementById("nextLotId").textContent = `${next.code} ${next.auctionId}`;
+        document.getElementById("nextCountdown").textContent = diff.text.replace("剩 ", "");
+        document.getElementById("nextLotTitle").textContent = `${next.dayShort.replace("🌟", "")} ${next.cstTime} · ${next.title.replace(/^[①-⑧]\s*/, "")}`;
+      } else {
+        document.getElementById("nextLotId").textContent = "DONE";
+        document.getElementById("nextCountdown").textContent = "暂无待截标项";
+        document.getElementById("nextLotTitle").textContent = "所有计划/观望拍品均已截标或已跳过";
+      }
+    }
+
+    function applyPreset(presetKey) {
+      const p = PRESETS[presetKey];
+      if (!p) return;
+      state.activePreset = presetKey;
+      Object.keys(p.lots).forEach(id => {
+        state.lots[id] = {
+          status: p.lots[id].status,
+          bidYen: p.lots[id].bidYen
+        };
+      });
+      if (state.view === "guide") {
+        state.view = "cards";
+      }
+      saveState();
+      renderAll();
+      showToast(`✅ 已套用：${p.name}`);
+    }
+
+    document.addEventListener("click", e => {
+      const copyBtn = e.target.closest("[data-copy]");
+      if (copyBtn) {
+        const id = copyBtn.getAttribute("data-copy");
+        copyText(id, `已复制拍品编号: ${id}`);
+        return;
+      }
+
+      const presetBtn = e.target.closest("[data-preset]");
+      if (presetBtn) {
+        applyPreset(presetBtn.getAttribute("data-preset"));
+        return;
+      }
+
+      const pill = e.target.closest(".pill");
+      if (pill) {
+        state.filter = pill.getAttribute("data-filter");
+        if (state.view === "guide") state.view = "cards";
+        saveState();
+        renderAll();
+        return;
+      }
+
+      const viewBtn = e.target.closest(".view-btn");
+      if (viewBtn) {
+        const v = viewBtn.getAttribute("data-view");
+        state.view = v;
+        saveState();
+        renderAll();
+        if (v === "guide") {
+          document.getElementById("guideSection").scrollIntoView({ behavior: "smooth" });
+        }
+        return;
+      }
+    });
+
+    function toggleRedlinePanel() {
+      state.redlineCollapsed = !state.redlineCollapsed;
+      saveState();
+      renderRedlines();
+    }
+
+    document.getElementById("redlineHeader").addEventListener("click", toggleRedlinePanel);
+    document.getElementById("redlineHeader").addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        toggleRedlinePanel();
+      }
+    });
+
+    document.addEventListener("input", e => {
+      if (e.target.matches("[data-bid-id]")) {
+        const id = e.target.getAttribute("data-bid-id");
+        const val = Number(e.target.value) || 0;
+        const item = ITEMS.find(x => x.auctionId === id);
+        state.lots[id].bidYen = val;
+        state.activePreset = "custom";
+        saveState();
+        renderSummary();
+        syncToolbarUI();
+        const onTrackEst = val + (item ? item.extraChassisYen : 0);
+        document.querySelectorAll(`[data-cny-hint="${id}"]`).forEach(hint => {
+          hint.textContent = state.view === "cards"
+            ? `拍价约 ${fmtCny(val)}｜配齐上轨约 ${fmtYen(onTrackEst)}`
+            : `${fmtCny(val)}｜上轨约${fmtYen(onTrackEst)}`;
+        });
+      }
+    });
+
+    document.addEventListener("change", e => {
+      if (e.target.matches("[data-status-id]")) {
+        const id = e.target.getAttribute("data-status-id");
+        state.lots[id].status = e.target.value;
+        state.activePreset = "custom";
+        saveState();
+        renderAll();
+      } else if (e.target.matches("[data-bid-id]")) {
+        const id = e.target.getAttribute("data-bid-id");
+        state.lots[id].bidYen = Number(e.target.value) || 0;
+        state.activePreset = "custom";
+        saveState();
+        renderAll();
+      } else if (e.target.matches("[data-check]")) {
+        const key = e.target.getAttribute("data-check");
+        state.checks[key] = e.target.checked;
+        saveState();
+        renderRedlines();
+      }
+    });
+
+    document.getElementById("rateInput").addEventListener("input", e => {
+      state.rate = Number(e.target.value) || 4.85;
+      saveState();
+      renderAll();
+    });
+
+    const searchInputEl = document.getElementById("searchInput");
+    searchInputEl.addEventListener("input", e => {
+      state.search = e.target.value || "";
+      document.getElementById("searchClearBtn").classList.toggle("visible", !!state.search.length);
+      renderCards();
+      renderTable();
+      updateCountdowns();
+    });
+
+    document.getElementById("searchClearBtn").addEventListener("click", () => {
+      state.search = "";
+      searchInputEl.value = "";
+      document.getElementById("searchClearBtn").classList.remove("visible");
+      renderCards();
+      renderTable();
+      updateCountdowns();
+      searchInputEl.focus();
+    });
+
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      applyTheme(state.theme);
+      saveState();
+    });
+
+    document.getElementById("copyMdBtn").addEventListener("click", () => {
+      copyText(MARKDOWN_EXPORT, "✅ 已复制完整 Markdown 版参拍指南");
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (!window.confirm("确定要恢复默认的「方案 B」参拍状态、出价与核对表吗？")) {
+        return;
+      }
+      localStorage.removeItem(STORAGE_KEY);
+      state.lots = {};
+      state.checks = {};
+      state.activePreset = "planB";
+      state.redlineCollapsed = false;
+      initDefaultState();
+      saveState();
+      renderAll();
+      showToast("已恢复默认参拍方案");
+    });
+
+    const backTopBtn = document.getElementById("backTopBtn");
+    window.addEventListener("scroll", () => {
+      backTopBtn.classList.toggle("show", window.scrollY > 360);
+    }, { passive: true });
+    backTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Boot
+    loadState();
+    renderAll();
+    setInterval(updateCountdowns, 1000);
+  </script>
+</body>
+</html>
